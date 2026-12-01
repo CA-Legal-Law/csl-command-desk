@@ -61,6 +61,7 @@
   }
 
   function render(m) {
+    window.CSLConsultations?.render(m);
     const group = key => sourceState(m,key).status === 'unavailable' ? {} : m[key] || {};
     const g=group('gsc'), a=group('ga4'), ads=group('ads'), c=group('clio'), intake=group('intake');
     const lm=group('lawmatics'), cr=group('callrail'), smith=group('smith'), consult=group('consultations');

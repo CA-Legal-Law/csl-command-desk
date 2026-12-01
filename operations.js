@@ -321,6 +321,9 @@
   }
 
   const metrics = json('../metrics.json');
+  metrics.then(window.CSLConsultations?.render).catch(() => {
+    document.querySelector('[data-calendar-status]').textContent = 'The monthly calendar report is unavailable.';
+  });
   metrics.then(renderMarketing).catch(() => { $('analytics-state').textContent = 'Marketing figures are unavailable.'; });
   metrics.then(metrics => {
     const clio = metrics.clio;
