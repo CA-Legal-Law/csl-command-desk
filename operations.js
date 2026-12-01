@@ -273,6 +273,7 @@
   }
 
   function renderScorecard(data) {
+    window.CSLMakeActivity?.render(data);
     const {period,source,funnel,indicators,activity} = data;
     const stale = source.status === 'stale' || Date.now() - Date.parse(source.at) > 36 * 3600000;
     const label = source.kind === 'google_sheets' ? 'Google Sheets refreshed' : 'Saved workbook dated';

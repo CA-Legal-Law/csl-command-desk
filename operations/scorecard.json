@@ -1,7 +1,7 @@
 {
   "source": {
     "kind": "google_sheets",
-    "at": "2026-12-01T01:07:00.899432+00:00",
+    "at": "2026-12-01T01:31:24.592135+00:00",
     "status": "current"
   },
   "period": {
@@ -24,6 +24,27 @@
     "last_activity": "2026-11-27",
     "awaiting_signature": 71,
     "conflicting_status": 0
+  },
+  "automation": {
+    "smith": {
+      "start_date": "2026-11-01",
+      "end_date": "2026-11-30",
+      "last_activity": "2026-11-30",
+      "calls": 411,
+      "booked": 173,
+      "message_only": 224,
+      "declined": 14,
+      "unclassified": 0,
+      "linked": 0,
+      "screened": 165,
+      "price_objection": 16,
+      "free_service": 8,
+      "transcript_fetched": 395
+    },
+    "health": {
+      "status": "not_configured",
+      "groups": []
+    }
   },
   "follow_up": {
     "unknown_source": 0.22,
