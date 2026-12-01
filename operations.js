@@ -88,13 +88,21 @@
   }
 
   function renderFollowUp(data) {
+    const docusign = data.docusign;
+    const agreementWindow = docusign?.start_date && docusign?.end_date
+      ? `Consults from ${date(docusign.start_date)} to ${date(docusign.end_date)}.` : 'DocuSign status feed unavailable.';
     const items = [
-      ['Unsigned agreements open',text(data.unsigned_agreements),'Check status and next steps for unsigned agreements tied to consultations in the last 45 days.'],
+      ['Prospects awaiting DocuSign signature',text(docusign?.awaiting_signature),
+        `${agreementWindow}${docusign?.last_activity ? ` Latest agreement activity recorded ${date(docusign.last_activity)}.` : ''}`],
       ['Consults without a verified outcome',text(data.follow_up.unverified_outcome,percent),'Confirm held, canceled, or no-show status in Lawmatics for consults missing verified outcomes in the last 28 days.'],
       ['Consults with unknown lead source',text(data.follow_up.unknown_source,percent),'Resolve unknown sources from the last 28 days before comparing channels by conversion.'],
       ['Consults with no rep recorded',text(data.follow_up.unassigned_rep,percent),'Check assignment in Lawmatics for consultations from the last 28 days.'],
       ['Reconcile sign-up units',text(data.weighted_reconciliation_gap),'Review the difference between tracker sign-up units and signed records matched to consultations.']
     ];
+    if (docusign?.conflicting_status > 0) {
+      items.splice(1,0,['DocuSign statuses to review',text(docusign.conflicting_status),
+        'Check prospects with both an open and a closed status on their latest recorded day.']);
+    }
     $('follow-up-items').replaceChildren(...items.map(([title,value,description]) => {
       const row = el('article',null,'follow-up');
       const content = el('div');
@@ -275,7 +283,7 @@
       metric('Consultations held',funnel.held,'Selected workbook period'),
       metric('Signed and matched',data.signed_consult_records,'Signed records matched to consults'),
       metric('Paid initial invoice units',indicators.paid_units.current,'Month to date · weighted'),
-      metric('Open unsigned agreements',data.unsigned_agreements,'Consults from the last 45 days')
+      metric('Awaiting DocuSign signature',data.docusign?.awaiting_signature,'Prospects from the last 60 days · via Make')
     );
     renderFunnel(funnel);
     renderFollowUp(data);
@@ -321,9 +329,13 @@
     const currentMonth = metrics._meta.generated_date?.slice(0,7);
     const period = clio.recent_matters_window || {};
     const receiptPeriod = period.start_date && period.end_date ? `${date(period.start_date)} to ${date(period.end_date)}` : '—';
+    const assessments = clio.assessment_payments_30d;
+    const paymentPeriod = assessments?.start_date && assessments?.end_date
+      ? `${date(assessments.start_date)} to ${date(assessments.end_date)}` : '—';
     $('clio-date').textContent = `Clio refreshed ${pacific.format(new Date(timestamp))} PT${source.status === 'stale' ? ' · Needs refresh' : ''}`;
     table('clio',['Metric','Value','Period'],[
       ['Applied collections',text(clio.collected_by_month?.[currentMonth],money),'Month to date'],
+      ['$999 assessment payment allocations',text(assessments?.count),paymentPeriod],
       ['Outstanding invoices',text(clio.ar_total,money),'At snapshot'],
       ['Invoice balance over 90 days',text(clio.ar_over_90,money),'At snapshot'],
       ['New matters with receipts',text(clio.new_paying_clients_30d),receiptPeriod],

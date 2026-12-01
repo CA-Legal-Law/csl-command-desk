@@ -3,7 +3,7 @@
 <link rel="stylesheet" href="../operations.css?v=df1955f5b159">
 <script src="../data-status.js?v=e63da4d74528" defer></script>
 <script src="../marketing-trends.js?v=c9885d0d2d49" defer></script>
-<script src="../operations.js?v=c5914d25c282" defer></script>
+<script src="../operations.js?v=6d898430bc90" defer></script>
 <style></style></head><body>
 <a class="skip" href="#main">Skip to scorecard</a>
 <header class="site-header">
@@ -38,13 +38,14 @@
     </section>
     <section id="follow-up" class="panel" aria-labelledby="follow-up-title">
       <h2 id="follow-up-title">Action Strip</h2>
+      <p class="caption">DocuSign follow-up uses the latest status Make recorded for each prospect in the consultation audit.</p>
       <div id="follow-up-items" class="follow-up-items"></div>
     </section>
   </div>
   <section id="kpi-windows" class="panel report-section" aria-labelledby="windows-title">
     <span id="rolling" class="anchor-alias" aria-hidden="true"></span>
     <h2 id="windows-title">KPI Windows (this period and rolling 30, 60 and 90 days)</h2>
-    <p class="caption">Rolling windows end on the last filled KPI Tracker date. Per-30-day averages use the 60- and 90-day totals.</p>
+    <p class="caption">Rolling windows end on the last filled KPI Tracker date. Per-30-day averages use the 60- and 90-day totals. See <a href="#collections">Clio payments and collections</a> for payments recorded in Clio.</p>
     <div id="rolling-table" class="table-wrap"></div>
   </section>
   <section id="reps" class="panel report-section" aria-labelledby="rep-title">
@@ -88,8 +89,9 @@
       <div id="activity-table" class="table-wrap long-table"></div>
     </section>
     <section id="collections" class="panel" aria-labelledby="collections-title">
-      <h2 id="collections-title">Collections and matters</h2>
+      <h2 id="collections-title">Clio payments, collections, and matters</h2>
       <p id="clio-date" class="caption" role="status">Loading Clio figures…</p><div id="clio" class="table-wrap"></div>
+      <p class="caption">The $999 figure counts active Clio allocations on invoices or matters labeled as assessments, using the payment date. The 30-day window ends on the refresh date.</p>
     </section>
   </div>
   <section id="compare" class="panel report-section"><h2>Period comparison</h2><p class="caption">Workbook comparison by event date. The periods and values follow the workbook’s Compare view.</p><div id="comparison-table" class="table-wrap"></div></section>
@@ -116,6 +118,6 @@
   <section id="workbook" class="panel report-section" aria-labelledby="workbook-title">
     <h2 id="workbook-title">Workbook tab index</h2><p class="caption">Find the public report for each tab. Client records, named rep views, and archived sheets are in the firm workbook.</p><div id="workbook-index" class="table-wrap"></div>
   </section>
-  <footer>Sources include the CSL operating workbook and Clio. Weighted engagement and invoice units describe service mix. Clio collections show applied receipts in dollars.</footer>
+  <footer>Clio is the firm’s payment source. The operating workbook tracks separate weighted engagement and invoice units.</footer>
 </main>
 </body></html>
