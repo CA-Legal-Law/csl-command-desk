@@ -56,6 +56,10 @@ main section[id], .anchor-alias { scroll-margin-top: 94px; }
 .report-detail { margin-top: 14px; }
 .report-detail summary, .trend-days summary { cursor: pointer; font-size: 13px; font-weight: 650; }
 .growth-trend { margin-top: 14px; }
+.meta-metrics { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(190px,100%),1fr)); gap: 12px; }
+.meta-metrics .metric { color: var(--ink); background: var(--page); border-color: var(--line); }
+.meta-metrics .metric .label, .meta-metrics .metric p:last-child { color: var(--secondary); font-size: 12px; }
+#meta-ads .table-scroll { overflow: auto; }
 .trend-days .table-scroll { overflow: auto; }
 .muted { color: var(--secondary); font-size: 13px; }
 .warning { color: var(--alert); font-weight: 650; }

@@ -37,29 +37,6 @@
       `<article class="growth-action"><h3>${esc(title)}</h3><p>${esc(evidence)}</p><a href="${esc(href)}">${esc(label)} →</a></article>`).join('');
   }
 
-  function renderMetaAds(m, meta) {
-    const target = $('meta-ads');
-    if (!target) return;
-    const state = sourceState(m,'meta_ads');
-    const status = m._meta?.sources?.meta_ads?.status;
-    if (state.status === 'unavailable') {
-      const message = status === 'failed' ? 'The Meta Ads pull failed. Check the ad account and reporting access.'
-        : 'Awaiting read-only access to the CSL Meta Ads account.';
-      target.innerHTML = `<section class="panel" aria-labelledby="meta-heading"><h3 id="meta-heading">Meta Ads</h3><p class="muted meta-status">${esc(message)}</p></section>`;
-      return;
-    }
-    const price = value => Number.isFinite(value) && /^[A-Z]{3}$/.test(meta.currency)
-      ? new Intl.NumberFormat('en-US',{style:'currency',currency:meta.currency}).format(value) : '—';
-    const prior = meta.previous || {};
-    target.innerHTML = `<section class="panel" aria-labelledby="meta-heading"><h3 id="meta-heading">Meta Ads</h3>
-      <p class="muted">${esc(win(meta))} · Completed 30 days${state.status === 'stale' ? ' · Needs refresh' : ''}</p><div class="cards meta-metrics">
-      ${card('Spend',price(meta.spend),change(meta.spend,prior.spend))}
-      ${card('Link clicks',n(meta.link_clicks),change(meta.link_clicks,prior.link_clicks))}
-      ${card('Meta-attributed leads',n(meta.leads),change(meta.leads,prior.leads))}
-      ${card('Cost per attributed lead',price(meta.cost_per_lead),change(meta.cost_per_lead,prior.cost_per_lead))}
-      </div><p class="caption">${n(meta.impressions)} impressions. Meta lead actions use platform attribution. Compare channels using verified leads and payments in the CRM.</p></section>`;
-  }
-
   function render(m) {
     window.CSLConsultations?.render(m);
     const group = key => sourceState(m,key).status === 'unavailable' ? {} : m[key] || {};
@@ -130,7 +107,7 @@
     const lsa=Object.entries(ads.lsa||{});
     $('lsa-table').innerHTML=table(['LSA account','Spend / 30d','Reported conversions / 30d','YTD leads','YTD spend','YTD cost / lead'],lsa.map(([key,r])=>[key,usd2((r.last_30d||{}).cost),n((r.last_30d||{}).conversions),n(r.leads_ytd),money(r.ytd_spend),usd2(r.cost_per_lead_ytd)]));
     $('lsa-response').innerHTML=lsa.map(([key,r])=>{const v=r.responsiveness||{};return `<p class="notice">LSA ${esc(key)} · ${esc(v.window||'response window unavailable')}: ${esc(n(v.replied))}/${esc(n(v.message_leads))} message leads received a firm reply; median first reply ${esc(v.hours_to_firm_reply?.median ?? '—')} hours among replies. ${esc(n(v.no_reply))} had no recorded reply. This measure excludes phone leads.</p>`;}).join('');
-    renderMetaAds(m,group('meta_ads'));
+    window.CSLMetaAds?.render(m);
     $('funnel').innerHTML=[['New intake leads',intake.leads,'CRM cohort; duplicates removed'],['Recorded outbound call',intake.called,'Dialpad call after lead creation'],['Call within 24 hours',intake.called_within_24h,'Of all new intake leads'],['Call within 72 hours',intake.called_within_72h,'Of all new intake leads'],['Signed and paid stage',intake.signed,'Lawmatics stage label; not an accounting receipt']].map(([label,v,note])=>`<div class="funnel-row"><span>${esc(label)}<small>${esc(note)}</small></span><strong>${esc(n(v))}</strong><div class="track"><i style="width:${Math.max(0,Math.min(100,(ratio(v,intake.leads)||0)*100))}%"></i></div></div>`).join('');
     $('intake-analysis').textContent=`${n(intake.never_called)} of ${n(intake.leads)} leads have no recorded outbound Dialpad callback (${pct(intake.never_called_share)}). Median delay among those called: ${n(intake.median_hours_to_call)} hours. This does not mean no contact: inbound conversations, email and SMS are outside this measure. Recent leads have had less time to mature. Lawmatics lead-record volume changed ${leadChange}.`;
     const consultState=sourceState(m,'consultations');

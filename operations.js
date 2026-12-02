@@ -233,6 +233,7 @@
   }
 
   function renderMarketing(metrics) {
+    window.CSLMetaAds?.render(metrics);
     const {sourceState} = CSLData;
     const {renderTrend} = CSLTrends;
     const states = key => sourceState(metrics,key);

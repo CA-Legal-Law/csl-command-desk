@@ -1,7 +1,7 @@
 {
   "source": {
     "kind": "google_sheets",
-    "at": "2026-12-02T18:47:15.788861+00:00",
+    "at": "2026-12-02T19:55:18.405290+00:00",
     "status": "current"
   },
   "period": {
@@ -30,16 +30,16 @@
       "start_date": "2026-11-03",
       "end_date": "2026-12-02",
       "last_activity": "2026-12-02",
-      "calls": 420,
-      "booked": 178,
-      "message_only": 226,
+      "calls": 421,
+      "booked": 179,
+      "message_only": 228,
       "declined": 14,
-      "unclassified": 2,
+      "unclassified": 0,
       "linked": 0,
-      "screened": 165,
+      "screened": 166,
       "price_objection": 14,
       "free_service": 8,
-      "transcript_fetched": 403
+      "transcript_fetched": 404
     },
     "health": {
       "status": "not_configured",
@@ -131,7 +131,7 @@
       [
         "Total calls (all Smith.ai calls)",
         "number",
-        37,
+        38,
         411,
         446,
         466
@@ -213,7 +213,7 @@
       [
         "Total calls (all Smith.ai calls)",
         "number",
-        37,
+        38,
         434,
         856,
         null
@@ -1792,7 +1792,7 @@
       [
         "Total calls (all Smith.ai calls)",
         "number",
-        37,
+        38,
         411,
         446,
         466,
@@ -2041,7 +2041,7 @@
       [
         "Total calls (all Smith.ai calls)",
         "number",
-        37,
+        38,
         434,
         856,
         "n/a",
@@ -2938,8 +2938,8 @@
     "intake": {
       "prep_upcoming": 11,
       "prep_past": 520,
-      "journey_classified": 1253,
-      "journey_booked": 497,
+      "journey_classified": 1256,
+      "journey_booked": 498,
       "referrals_logged": 97,
       "booking_gaps_reviewed": 30
     }
