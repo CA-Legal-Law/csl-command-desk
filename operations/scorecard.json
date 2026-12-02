@@ -1,7 +1,7 @@
 {
   "source": {
     "kind": "google_sheets",
-    "at": "2026-12-02T19:55:18.405290+00:00",
+    "at": "2026-12-02T23:16:35.954003+00:00",
     "status": "current"
   },
   "period": {
@@ -30,16 +30,16 @@
       "start_date": "2026-11-03",
       "end_date": "2026-12-02",
       "last_activity": "2026-12-02",
-      "calls": 421,
-      "booked": 179,
-      "message_only": 228,
+      "calls": 430,
+      "booked": 182,
+      "message_only": 234,
       "declined": 14,
       "unclassified": 0,
       "linked": 0,
-      "screened": 166,
+      "screened": 170,
       "price_objection": 14,
       "free_service": 8,
-      "transcript_fetched": 404
+      "transcript_fetched": 413
     },
     "health": {
       "status": "not_configured",
@@ -131,7 +131,7 @@
       [
         "Total calls (all Smith.ai calls)",
         "number",
-        38,
+        47,
         411,
         446,
         466
@@ -213,7 +213,7 @@
       [
         "Total calls (all Smith.ai calls)",
         "number",
-        38,
+        47,
         434,
         856,
         null
@@ -447,7 +447,7 @@
       [
         "Consults booked for the next 7 days",
         "number",
-        10,
+        14,
         null,
         39
       ],
@@ -932,7 +932,7 @@
       ],
       [
         "Missed consults without an audit row",
-        4
+        8
       ],
       [
         "Off-calendar consults pending review",
@@ -1754,7 +1754,7 @@
       ],
       [
         "Organic Search",
-        21,
+        22,
         4
       ],
       [
@@ -1774,7 +1774,7 @@
       ],
       [
         "Unknown",
-        2,
+        1,
         0
       ],
       [
@@ -1792,7 +1792,7 @@
       [
         "Total calls (all Smith.ai calls)",
         "number",
-        38,
+        47,
         411,
         446,
         466,
@@ -2041,7 +2041,7 @@
       [
         "Total calls (all Smith.ai calls)",
         "number",
-        38,
+        47,
         434,
         856,
         "n/a",
@@ -2654,12 +2654,12 @@
         [
           "Organic Search",
           0,
-          10,
+          11,
           3,
-          13,
-          0.34210526315789475,
+          14,
+          0.3684210526315789,
           3,
-          10,
+          11,
           0
         ],
         [
@@ -2720,13 +2720,13 @@
         [
           "Unknown",
           0,
-          2,
+          1,
           0,
-          2,
-          0.05263157894736842,
+          1,
+          0.02631578947368421,
           0,
           0,
-          2
+          1
         ],
         [
           "Firm",
@@ -2736,8 +2736,8 @@
           38,
           1,
           24,
-          12,
-          2
+          13,
+          1
         ],
         [
           "Lawmatics Source blank, wrong or unverified",
@@ -2897,13 +2897,13 @@
         0,
         0,
         1,
-        1,
+        2,
         0,
         0,
         0,
         0,
         0,
-        1,
+        0,
         3
       ],
       [
@@ -2925,21 +2925,396 @@
         3,
         9,
         2,
-        13,
+        14,
         5,
         1,
         0,
         2,
         1,
-        2,
+        1,
         38
       ]
     ],
+    "marketing": {
+      "spend_through": "2026-11-30",
+      "active_client_dates": [
+        "2026-11-30",
+        "2026-11-30"
+      ],
+      "sources": [
+        [
+          "Google LSA",
+          0,
+          1,
+          1,
+          0,
+          null,
+          null,
+          null,
+          9,
+          9,
+          0
+        ],
+        [
+          "Google Paid Search",
+          0,
+          1,
+          1,
+          0,
+          null,
+          null,
+          null,
+          16,
+          16,
+          0
+        ],
+        [
+          "YouTube",
+          0,
+          0,
+          0,
+          0,
+          null,
+          null,
+          null,
+          0,
+          0,
+          null
+        ],
+        [
+          "Meta",
+          0,
+          0,
+          0,
+          0,
+          null,
+          null,
+          null,
+          1,
+          1,
+          0
+        ],
+        [
+          "ChatGPT Ads",
+          0,
+          1,
+          1,
+          0,
+          null,
+          null,
+          null,
+          1,
+          1,
+          0
+        ],
+        [
+          "Paid media total",
+          0,
+          3,
+          3,
+          0,
+          null,
+          null,
+          null,
+          27,
+          27,
+          0
+        ],
+        [
+          "Agency fee (Ellipsis)",
+          0,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "All paid marketing (media + agency)",
+          0,
+          3,
+          3,
+          0,
+          null,
+          null,
+          null,
+          27,
+          27,
+          0
+        ],
+        [
+          "Google Business Profile",
+          0,
+          0,
+          0,
+          0,
+          null,
+          null,
+          null,
+          2,
+          2,
+          0
+        ],
+        [
+          "Organic search",
+          0,
+          1,
+          1,
+          0,
+          null,
+          null,
+          null,
+          24,
+          24,
+          0
+        ],
+        [
+          "AI assistant / ChatGPT (organic)",
+          0,
+          1,
+          1,
+          0,
+          null,
+          null,
+          null,
+          6,
+          6,
+          0
+        ],
+        [
+          "Referral / directory",
+          0,
+          0,
+          0,
+          0,
+          null,
+          null,
+          null,
+          3,
+          3,
+          0
+        ],
+        [
+          "Existing/Former client",
+          0,
+          0,
+          0,
+          0,
+          null,
+          null,
+          null,
+          3,
+          3,
+          0
+        ],
+        [
+          "Google (unverified: LSA, Ads or organic)",
+          0,
+          3,
+          3,
+          0,
+          null,
+          null,
+          null,
+          8,
+          8,
+          0
+        ],
+        [
+          "Unknown",
+          0,
+          2,
+          2,
+          0,
+          null,
+          null,
+          null,
+          6,
+          6,
+          0
+        ],
+        [
+          "Engaged before 2026 (source not tracked)",
+          0,
+          0,
+          0,
+          0,
+          null,
+          null,
+          null,
+          3,
+          3,
+          0
+        ],
+        [
+          "Other 2026 client (no new-engagement row)",
+          0,
+          0,
+          0,
+          0,
+          null,
+          null,
+          null,
+          1,
+          1,
+          0
+        ],
+        [
+          "All sources (firm)",
+          0,
+          10,
+          10,
+          0,
+          null,
+          null,
+          null,
+          83,
+          83,
+          0
+        ]
+      ],
+      "accounts": [
+        [
+          "Google LSA: Inheritance, Probate, Trust disputes",
+          0,
+          3369.35,
+          -1,
+          30251.639999999996,
+          null,
+          null,
+          null
+        ],
+        [
+          "Google LSA: Civil and business litigation",
+          0,
+          651.45,
+          -1,
+          10300.67,
+          null,
+          null,
+          null
+        ],
+        [
+          "Google LSA: Employment",
+          0,
+          0,
+          null,
+          2077.42,
+          null,
+          null,
+          null
+        ],
+        [
+          "Google Ads search: Inheritance Disputes",
+          0,
+          686.74,
+          -1,
+          21607.510000000006,
+          null,
+          null,
+          null
+        ],
+        [
+          "Google Ads search: Will Litigation",
+          0,
+          660.17,
+          -1,
+          9845.800000000001,
+          null,
+          null,
+          null
+        ],
+        [
+          "Google Ads search: Estate Planning",
+          0,
+          657.34,
+          -1,
+          5650.7300000000005,
+          null,
+          null,
+          null
+        ],
+        [
+          "Google Ads: brand search and Performance Max",
+          0,
+          0,
+          null,
+          274.1,
+          null,
+          null,
+          null
+        ],
+        [
+          "YouTube: CIL video views",
+          0,
+          313.21999999999997,
+          -1,
+          313.21999999999997,
+          null,
+          null,
+          null
+        ],
+        [
+          "Meta: Instagram profile visits and boosted posts",
+          0,
+          61.77,
+          -1,
+          8128.8,
+          null,
+          null,
+          null
+        ],
+        [
+          "Meta: lead ads",
+          0,
+          744.12,
+          -1,
+          744.12,
+          null,
+          null,
+          null
+        ],
+        [
+          "ChatGPT Ads",
+          0,
+          812.6,
+          -1,
+          827.11,
+          null,
+          null,
+          null
+        ],
+        [
+          "Ellipsis agency fee ($4,000 per month)",
+          0,
+          4000,
+          -1,
+          16000,
+          null,
+          null,
+          null
+        ],
+        [
+          "Total marketing spend",
+          0,
+          11956.760000000002,
+          -1,
+          106021.12000000001,
+          0,
+          null,
+          null
+        ]
+      ]
+    },
     "intake": {
       "prep_upcoming": 11,
-      "prep_past": 520,
-      "journey_classified": 1256,
-      "journey_booked": 498,
+      "prep_past": 524,
+      "journey_classified": 1265,
+      "journey_booked": 501,
       "referrals_logged": 97,
       "booking_gaps_reviewed": 30
     }

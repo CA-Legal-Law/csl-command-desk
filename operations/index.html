@@ -6,7 +6,7 @@
 <script src="../meta-ads.js?v=851108715a89" defer></script>
 <script src="../monthly-consultations.js?v=14f149074e98" defer></script>
 <script src="../make-activity.js?v=3a4a77c089c8" defer></script>
-<script src="../operations.js?v=440173586772" defer></script>
+<script src="../operations.js?v=cdabd0c1dfe2" defer></script>
 <style></style></head><body>
 <a class="skip" href="#main">Skip to scorecard</a>
 <header class="site-header">
@@ -16,7 +16,7 @@
       <a href="#overview">Overview</a><a href="#monthly-bookings">Monthly bookings</a><a href="#kpi-windows">KPI Windows</a><a href="#reps">Rep Scorecard</a><a href="#search">Search Console</a><a href="#analytics">GA4</a><a href="#automation">Make activity</a><a href="#marketing-roi">Marketing ROI</a>
       <details class="report-menu"><summary>All reports</summary>
         <div class="report-menu-grid">
-          <div><strong>Marketing</strong><a href="#search">Search Console</a><a href="#analytics">Google Analytics</a><a href="#meta-ads">Meta Ads</a><a href="#activity">Acquisition and spend</a><a href="#channels">Lead Channel</a><a href="#source-attribution">Sign-Up Source Attribution</a><a href="#lead-type-channel">Sign-Ups by Lead Type and Channel</a><a href="#attribution">Attribution log totals</a></div>
+          <div><strong>Marketing</strong><a href="#search">Search Console</a><a href="#analytics">Google Analytics</a><a href="#meta-ads">Meta Ads</a><a href="#activity">Acquisition and spend</a><a href="#channels">Lead Channel</a><a href="#source-attribution">Sign-Up Source Attribution</a><a href="#workbook-marketing">Workbook Marketing</a><a href="#lead-type-channel">Sign-Ups by Lead Type and Channel</a><a href="#attribution">Attribution log totals</a></div>
           <div><strong>Operations</strong><a href="#funnel">Lead Funnel, Top to Bottom</a><a href="#reps">Rep Scorecard (consults in the period)</a><a href="#kpi-windows">KPI Windows</a><a href="#follow-up">Action Strip</a><a href="#trends">Monthly trend</a><a href="#periods">Daily to yearly activity</a><a href="#compare">Period comparison</a><a href="#indicators">Performance indicators</a></div>
           <div><strong>Service and audit</strong><a href="#services">Service Offered</a><a href="#signing">Sign-Ups by Signing Date</a><a href="#intake">Prep, bookings, and referrals</a><a href="#audit">Audit and exceptions</a><a href="#collections">Collections</a><a href="#workbook">Workbook tab index</a></div>
         </div>
@@ -88,6 +88,15 @@
     <details class="report-detail"><summary>Recorded channels, events, and landing pages</summary><div id="analytics-channels" class="table-wrap"></div><div id="analytics-events" class="table-wrap"></div><div id="analytics-pages" class="table-wrap"></div></details>
   </section>
   <section id="meta-ads" class="report-section" aria-label="Meta Ads"></section>
+  <section id="workbook-marketing" class="panel report-section" aria-labelledby="workbook-marketing-title">
+    <h2 id="workbook-marketing-title">Workbook marketing performance</h2>
+    <p id="workbook-marketing-coverage" class="caption"></p>
+    <h3>Spend, consultations, and clients by source</h3>
+    <p class="caption">Active clients had a paid Clio invoice or trust deposit request within the 60 days ending on the date shown. The workbook attributes them to their first 2026 engagement source, when available.</p>
+    <div id="workbook-spend-sources" class="table-wrap"></div>
+    <h3>Spend by account</h3>
+    <div id="workbook-spend-accounts" class="table-wrap"></div>
+  </section>
   <section id="marketing-roi" class="panel report-section"><h2>Marketing ROI</h2><p class="caption">Firm reporting on spend, signed clients, earned collections, and 30-day returns by source and service.</p><p><a href="https://github.com/CA-Legal-Law/corcoran-smith-law/blob/main/reports/marketing-roi.md">Open the restricted Marketing ROI report</a> · Firm GitHub sign-in</p></section>
   <div class="split secondary">
     <section id="activity" class="panel" aria-labelledby="activity-title">

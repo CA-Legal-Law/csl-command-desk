@@ -13,6 +13,11 @@
   const WORKBOOK_TABS = [
     ['Command Dashboard','#funnel','Funnel, goals, and projections'], ['Rep View','#reps','Rep Scorecard. Named reports in the firm workbook.'],
     ['Compare','#compare','Reporting-period comparison'], ['Sign-Up Attribution','#source-attribution','Signings by period and source verification'],
+    ['Marketing Spend','#workbook-marketing','Workbook spend by source and account'],
+    ['Ad Account Changes','','Budget, targeting, and campaign change log in the firm workbook'],
+    ['Sign-Up Sources','#workbook-marketing','Signed clients by marketing source'],
+    ['Client Payment Dates','#workbook-marketing','Active clients by marketing source'],
+    ['Consult Sources','#workbook-marketing','Scheduled and held consultations by source'],
     ['Consultation Audit [NEW]','#audit','Audit totals here. Consultation records in the firm workbook.'],
     ['Funnel Scorecard','#funnel-detail','Funnel targets and 12-period trends'], ['Pre-Consult Prep','#intake','Consultation preparation counts'],
     ['Lead Journey','#intake','Booking-class totals'], ['Missed Consults','#audit','Missed consultation count'],
@@ -22,6 +27,8 @@
     ['Funnel Indicators','#indicators','Performance against goals'], ['Funnel Ledger','#signing','Signing and timing totals here. Individual records in the firm workbook.'],
     ['Funnel KPI Feed','#activity','Tracker totals and coverage'], ['Funnel Maps & Goals','#funnel','Goal values here. Source mappings in the firm workbook.'],
     ['Funnel KPI Snapshot','','Historical fallback in the firm workbook'],
+    ['Standards','','Firm terminology and operating standards in the firm workbook'],
+    ['Slack Post','','Internal Slack reporting queue in the firm workbook'],
     ...['Dashboard (old)','Metrics','Draft Follow-Ups','Backfill 2026-10-23','SCRATCH - Automation Test','Consultation Audit']
       .map(name => [`[DO NOT USE] ${name}`,'','Archived in the firm workbook'])
   ];
@@ -209,6 +216,21 @@
       ({label,cells:values.map(value => text(value,formatFor[kind]))})));
     renderCommandDashboardTables(reports);
     renderSourceAttribution(reports);
+    const marketing = reports.marketing || {};
+    const [active, priorActive] = marketing.active_client_dates || [];
+    $('workbook-marketing-coverage').textContent = marketing.spend_through
+      ? `Workbook spend recorded through ${date(marketing.spend_through)}. Later activity appears as the workbook is updated.`
+      : 'Spend follows the selected workbook period and recorded entries.';
+    table('workbook-spend-sources', ['Marketing source', 'Spend', 'Consults set', 'Consults held', 'Signed clients',
+      'Cost / consult set', 'Cost / consult held', 'Cost / signed client',
+      active ? `Active · ${date(active)}` : 'Active clients', priorActive ? `Prior · ${date(priorActive)}` : 'Prior active clients', 'Active change'],
+    (marketing.sources || []).map(([label, ...values]) => ({
+      label, cells: values.map((value, index) => text(value, [money, number, number, number, money, money, money, number, number, percent][index]))
+    })));
+    table('workbook-spend-accounts', ['Account or campaign', 'Selected period', 'Prior period', 'Change', 'Year to date',
+      'Platform leads', 'Cost / platform lead', 'Share of spend'], (marketing.accounts || []).map(([label, ...values]) => ({
+      label, cells: values.map((value, index) => text(value, [money, money, percent, money, number, money, percent][index]))
+    })));
     numericReport('comparison-table',['Metric',...months.map(item => monthName(item.month))],reports.comparison);
     numericReport('indicators-table',['Indicator','Current','Prior','Goal'],reports.indicators);
     for (const [id,title,rows] of [['channel-table','Channel',reports.channels],['service-table','Service',reports.services]]) {

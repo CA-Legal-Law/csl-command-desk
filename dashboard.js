@@ -21,22 +21,6 @@
     $(id).innerHTML = entries.length ? entries.map(([label,v])=>`<div class="bar-row"><span>${esc(label)}</span><div class="track"><i style="width:${Math.max(0,(Number(v)||0)/max*100)}%"></i></div><b>${esc(currency?money(v):n(v))}</b></div>`).join('') : '<p class="muted">No series available.</p>';
   }
 
-  function actionCards(g, a, ads, lawmatics) {
-    const lsa = Object.values(ads.lsa || {})[0]?.responsiveness || {};
-    const analytics = a.pageview_tracking_ok === false ? ['Restore GA4 page views',
-      `${n(a.page_views)} page views across ${n(a.sessions_total)} recorded sessions. Verify a page view and one consultation submission in DebugView.`, '#analytics', 'Inspect Google Analytics'] :
-      ['Check website lead measurement', 'Check a test submission against the GA4 event and the corresponding Lawmatics record.', '#analytics', 'Inspect Google Analytics'];
-    const search = ['Improve pages with low search CTR',
-      Number.isFinite(g.clicks) && Number.isFinite(g.previous?.clicks) && g.clicks < g.previous.clicks
-        ? `${n(g.previous.clicks - g.clicks)} fewer search clicks than the prior 28 days. Start with pages earning high impressions and a low click-through rate.`
-        : 'Review titles on relevant pages that receive many impressions and relatively few clicks.', '#search', 'Inspect Search Console'];
-    const acquisition = lsa.no_reply > 0 ? ['Follow up on Local Services messages',
-      `${n(lsa.no_reply)} of ${n(lsa.message_leads)} message leads had no recorded firm reply. Check those leads and assign a first-response owner.`, '#lsa-response', 'Inspect Local Services'] :
-      ['Track leads through to payment', `${pct(lawmatics.attribution_health)} of sampled Lawmatics prospects have attribution. Carry campaign source through booking and verified payment.`, '#lead-to-close', 'Inspect intake'];
-    return [analytics,search,acquisition].map(([title,evidence,href,label]) =>
-      `<article class="growth-action"><h3>${esc(title)}</h3><p>${esc(evidence)}</p><a href="${esc(href)}">${esc(label)} →</a></article>`).join('');
-  }
-
   function render(m) {
     window.CSLConsultations?.render(m);
     const group = key => sourceState(m,key).status === 'unavailable' ? {} : m[key] || {};
@@ -47,18 +31,12 @@
     const months=collected.filter(([k])=>k<month).slice(-6), last=c.collected_last_month;
     const priorMonth=months.length>1 ? months[months.length-2][1] : undefined;
     const leadChange=change(lm.leads_last_30d,lm.leads_prev_30d);
-    const closeCard=card('New matters that have paid',n(c.new_paying_clients_30d),`Of ${n(c.new_matters_30d)} newly opened matters · ${cohortWindow(c.recent_matters_window || {})}`,'clio.new_paying_clients_30d');
-    const overview = $('growth-actions');
-    $('scorecard').innerHTML=(overview ? [
-      card('Organic search clicks',n(g.clicks),change(g.clicks,g.previous?.clicks)+' · 28 days','gsc.clicks'),
-      card('Recorded GA4 sessions',n(a.sessions_total),a.pageview_tracking_ok ? change(a.sessions_total,a.previous?.sessions)+' · 28 days' : '28 days · Page-view measurement incomplete','ga4.sessions_total'),
-      card('Initial consultations scheduled',n(consult.scheduled),`${win(consult)} · ${n(consult.canceled)} canceled`,'consultations.scheduled'),
-      closeCard] : [
+    if (window.CSLDesk) window.CSLDesk.render(m).catch(window.CSLDesk.unavailable);
+    else $('scorecard').innerHTML=[
       card('Collected last full month',money(last),`${c.last_complete_month || 'Month unavailable'} · Clio allocations`, 'clio.collected_last_month','usd0'),
       card('New matters that have paid',n(c.new_paying_clients_30d),`Of ${n(c.new_matters_30d)} newly opened matters · ${usd2(c.new_matter_collected_30d)} applied · ${cohortWindow(c.recent_matters_window || {})}`,'clio.new_paying_clients_30d'),
       card('New intake leads',n(intake.leads),`${cohortWindow(intake)} · excludes detected duplicates and tests`,'intake.leads'),
-      card('Paid search spend',money((ads.last_30d || {}).cost),`${win(ads)} · LSA shown separately`,'ads.last_30d.cost','usd0')]).join('');
-    if (overview) overview.innerHTML=actionCards(g,a,ads,lm);
+      card('Paid search spend',money((ads.last_30d || {}).cost),`${win(ads)} · LSA shown separately`,'ads.last_30d.cost','usd0')].join('');
     $('business-summary').textContent=`${c.last_complete_month || 'Last month'} collections were ${money(last)} (${change(last,priorMonth)}). Lawmatics recorded ${n(intake.leads)} intake leads; ${n(intake.called)} have a recorded outbound Dialpad call after arrival. Clio opened ${n(c.new_matters_30d)} matters in its rolling 30-day cohort, and ${n(c.new_paying_clients_30d)} have collected money so far. These systems use different cohorts and definitions; this is an operating scorecard, not a joined customer-conversion rate.`;
     $('cash-summary').textContent=`${year || 'Year'} collections to the snapshot: ${c.collected_by_month ? money(ytd) : '—'}. Last 12 complete calendar months: ${money(c.collected_last_12mo)}. Outstanding bills: ${money(c.ar_total)}, including ${money(c.ar_over_90)} over 90 days. Collections include active payment allocations only; voided allocations and credit notes are excluded. They do not establish net profit.`;
     bars('collections-chart',months,true);
@@ -166,6 +144,7 @@
   fetch(base+'metrics.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error('metrics unavailable');return r.json();}).then(render).catch(error=>{
     console.error('Dashboard metrics could not be rendered:',error.message);
     CSLData.fail();
+    window.CSLDesk?.unavailable();
     document.querySelectorAll('[data-dynamic]').forEach(el=>el.replaceChildren());
     $('business-summary').textContent='Metrics unavailable. Reload to retry.';
   });
