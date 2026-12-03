@@ -1,45 +1,45 @@
 {
   "source": {
     "kind": "google_sheets",
-    "at": "2026-12-02T23:16:35.954003+00:00",
+    "at": "2026-12-03T16:45:18.648709+00:00",
     "status": "current"
   },
   "period": {
     "start": "2026-12-01",
-    "end": "2026-12-02"
+    "end": "2026-12-03"
   },
   "funnel": {
-    "new_leads": 18,
+    "new_leads": 28,
     "scheduled": 13,
     "held": 12,
-    "offers": 0,
+    "offers": 4,
     "weighted_signups": 1
   },
   "signed_consult_records": 1,
   "weighted_reconciliation_gap": 0,
-  "unsigned_agreements": 50,
+  "unsigned_agreements": 53,
   "docusign": {
-    "start_date": "2026-10-04",
-    "end_date": "2026-12-02",
-    "last_activity": "2026-12-01",
-    "awaiting_signature": 54,
+    "start_date": "2026-10-05",
+    "end_date": "2026-12-03",
+    "last_activity": "2026-12-02",
+    "awaiting_signature": 57,
     "conflicting_status": 0
   },
   "automation": {
     "smith": {
-      "start_date": "2026-11-03",
-      "end_date": "2026-12-02",
-      "last_activity": "2026-12-02",
-      "calls": 430,
-      "booked": 182,
-      "message_only": 234,
+      "start_date": "2026-11-04",
+      "end_date": "2026-12-03",
+      "last_activity": "2026-12-03",
+      "calls": 418,
+      "booked": 180,
+      "message_only": 224,
       "declined": 14,
       "unclassified": 0,
       "linked": 0,
-      "screened": 170,
+      "screened": 163,
       "price_objection": 14,
-      "free_service": 8,
-      "transcript_fetched": 413
+      "free_service": 7,
+      "transcript_fetched": 401
     },
     "health": {
       "status": "not_configured",
@@ -47,52 +47,52 @@
     }
   },
   "follow_up": {
-    "unknown_source": 0.2147239263803681,
-    "unverified_outcome": 0.06748466257668712,
-    "unassigned_rep": 0.012269938650306749
+    "unknown_source": 0.2289156626506024,
+    "unverified_outcome": 0.05421686746987952,
+    "unassigned_rep": 0.012048192771084338
   },
   "indicators": {
     "show_rate": {
-      "current": 0.8089887640449438,
-      "prior": 0.6111111111111112,
+      "current": 0.8081395348837209,
+      "prior": 0.6358024691358025,
       "target": 0.8
     },
     "fast_offers": {
-      "current": 0.48226950354609927,
-      "prior": 0.2647058823529412,
+      "current": 0.4589041095890411,
+      "prior": 0.29523809523809524,
       "target": 0.7
     },
     "close_rate": {
-      "current": 0.1736111111111111,
-      "prior": 0.13131313131313133,
-      "target": 0.2
+      "current": 0.17625899280575538,
+      "prior": 0.12135922330097088,
+      "target": 0.15
     },
     "paid_units": {
       "current": 1,
       "prior": 20,
-      "target": 0.6451612903225806
+      "target": 1.2903225806451613
     }
   },
   "activity": {
     "smith_bookings": {
-      "total": 11,
-      "days": 1,
-      "latest": "2026-12-01"
+      "total": 17,
+      "days": 2,
+      "latest": "2026-12-02"
     },
     "meta_spend": {
-      "total": 36.39,
-      "days": 1,
-      "latest": "2026-12-01"
+      "total": 65.7,
+      "days": 2,
+      "latest": "2026-12-02"
     },
     "meta_leads": {
       "total": 1,
-      "days": 1,
-      "latest": "2026-12-01"
+      "days": 2,
+      "latest": "2026-12-02"
     },
     "chatgpt_spend": {
-      "total": 44,
-      "days": 1,
-      "latest": "2026-12-01"
+      "total": 81.84,
+      "days": 2,
+      "latest": "2026-12-02"
     },
     "chatgpt_leads": {
       "total": 0,
@@ -131,34 +131,34 @@
       [
         "Total calls (all Smith.ai calls)",
         "number",
-        47,
+        50,
         411,
-        446,
+        453,
         466
       ],
       [
         "New leads",
         "number",
-        18,
+        28,
         262,
-        282,
-        294
+        285,
+        290
       ],
       [
         "New leads to booked",
         "percent",
-        0.6111111111111112,
+        0.6071428571428571,
         0.6106870229007634,
         0.6,
-        0.5986394557823129
+        0.6
       ],
       [
         "Booked by Smith.ai",
         "number",
-        11,
+        17,
         160,
-        169,
-        176
+        171,
+        174
       ],
       [
         "On the Lawmatics calendar (all booking sources)",
@@ -166,7 +166,7 @@
         13,
         185,
         172,
-        184
+        171
       ],
       [
         "Booked to held",
@@ -174,7 +174,7 @@
         0.9230769230769231,
         0.8,
         0.8,
-        0.7608695652173914
+        0.7602339181286549
       ],
       [
         "Held",
@@ -182,23 +182,23 @@
         12,
         148,
         126,
-        140
+        130
       ],
       [
         "Agreements sent (for consults in the period)",
         "number",
-        0,
-        87,
-        72,
-        67
+        4,
+        89,
+        74,
+        71
       ],
       [
         "Held to signed",
         "percent",
         0.08333333333333333,
         0.16216216216216217,
-        0.2,
-        0.14285714285714285
+        0.15,
+        0.14615384615384616
       ],
       [
         "NEW-CLIENT SIGN-UPS",
@@ -206,81 +206,81 @@
         1,
         24,
         20,
-        20
+        19
       ]
     ],
     "rolling": [
       [
         "Total calls (all Smith.ai calls)",
         "number",
-        47,
-        434,
-        856,
+        50,
+        432,
+        860,
         null
       ],
       [
         "New leads",
         "number",
-        18,
-        274,
-        548,
-        828
+        28,
+        271,
+        547,
+        822
       ],
       [
         "New leads to booked",
         "percent",
-        0.6111111111111112,
-        0.6204379562043796,
-        0.6040145985401459,
-        0.5942028985507246
+        0.6071428571428571,
+        0.6273062730627307,
+        0.6087751371115173,
+        0.597323600973236
       ],
       [
         "Booked by Smith.ai",
         "number",
-        11,
+        17,
         170,
-        331,
-        492
+        333,
+        491
       ],
       [
         "On the Lawmatics calendar (all booking sources)",
         "number",
         13,
-        190,
-        362,
-        491
+        181,
+        356,
+        486
       ],
       [
         "Booked to held",
         "percent",
         0.9230769230769231,
-        0.8105263157894737,
-        0.712707182320442,
-        0.7393075356415478
+        0.8066298342541437,
+        0.7134831460674157,
+        0.7366255144032922
       ],
       [
         "Held",
         "number",
         12,
-        154,
-        258,
-        363
+        146,
+        254,
+        358
       ],
       [
         "Agreements sent (for consults in the window)",
         "number",
-        0,
-        83,
-        148,
-        205
+        4,
+        85,
+        153,
+        210
       ],
       [
         "Held to signed",
         "percent",
         0.08333333333333333,
-        0.16233766233766234,
-        0.14728682170542637,
-        0.15977961432506887
+        0.17123287671232876,
+        0.14960629921259844,
+        0.16201117318435754
       ],
       [
         "NEW-CLIENT SIGN-UPS (KPI row 22)",
@@ -294,9 +294,9 @@
         "Sign-ups matched to a consult (by signing date)",
         "number",
         1,
-        20,
-        31,
-        50
+        21,
+        32,
+        51
       ],
       [
         "Avg days, consult held to signed",
@@ -318,9 +318,9 @@
         "Sign-ups with a send date on file",
         "number",
         1,
-        15,
-        15,
-        15
+        16,
+        16,
+        16
       ]
     ],
     "comparison": [
@@ -433,121 +433,121 @@
       [
         "New-lead calls per week",
         "number",
-        63.5,
-        62.5,
-        66
+        62.75,
+        61.25,
+        65
       ],
       [
         "Smith.ai booking rate",
         "percent",
-        0.6259842519685039,
-        0.616,
+        0.6334661354581673,
+        0.5918367346938775,
         0.6
       ],
       [
         "Consults booked for the next 7 days",
         "number",
-        14,
+        7,
         null,
         39
       ],
       [
         "Show rate (held / scheduled)",
         "percent",
-        0.8089887640449438,
-        0.6111111111111112,
+        0.8081395348837209,
+        0.6358024691358025,
         0.8
       ],
       [
         "Agreements sent within 1 day of consult",
         "percent",
-        0.48226950354609927,
-        0.2647058823529412,
+        0.4589041095890411,
+        0.29523809523809524,
         0.7
       ],
       [
         "Offer rate (agreements sent / held)",
         "percent",
-        0.5531914893617021,
-        0.5882352941176471,
+        0.541095890410959,
+        0.6095238095238096,
         0.6
       ],
       [
         "Open unsigned agreements (pipeline)",
         "number",
-        50,
+        53,
         null,
         63
       ],
       [
         "Unknown lead-source share",
         "percent",
-        0.2147239263803681,
-        0.17763157894736842,
+        0.2289156626506024,
+        0.16447368421052633,
         0.1
       ],
       [
         "Unassigned-rep share",
         "percent",
-        0.012269938650306749,
-        0.13157894736842105,
+        0.012048192771084338,
+        0.125,
         0.05
       ],
       [
         "Outcome evidence gap",
         "percent",
-        0.06748466257668712,
-        0.2894736842105263,
+        0.05421686746987952,
+        0.27631578947368424,
         0.05
       ],
       [
         "Average Sales Score",
         "number",
-        49.6,
-        45.6,
+        49.3,
+        45.9,
         60
       ],
       [
         "New-client sign-ups MTD as % of prorated goal",
         "percent",
-        1.55,
+        0.775,
         1.2,
         1
       ],
       [
         "Projected month-end new-client sign-ups",
         "number",
-        31,
+        15.5,
         24,
         20
       ],
       [
         "Close rate, all Phase 1 (new-client sign-ups / held)",
         "percent",
-        0.1736111111111111,
-        0.13131313131313133,
-        0.2
+        0.17625899280575538,
+        0.12135922330097088,
+        0.15
       ],
       [
         "Close rate, core (whiteboard basis)",
         "percent",
-        0.1736111111111111,
-        0.13131313131313133,
-        0.2
+        0.17625899280575538,
+        0.12135922330097088,
+        0.15
       ],
       [
         "Lead-to-client conversion",
         "percent",
-        0.0984251968503937,
-        0.052,
-        0.096
+        0.09760956175298804,
+        0.05102040816326531,
+        0.072
       ],
       [
         "Paid initial invoices (weighted units)",
         "number",
         1,
         20,
-        0.6451612903225806
+        1.2903225806451613
       ],
       [
         "Median days, consult to signed",
@@ -559,7 +559,7 @@
       [
         "Paid-media spend per new-client sign-up (Meta + ChatGPT only)",
         "money",
-        60.73479999999999,
+        63.422448979591834,
         null,
         null
       ]
@@ -567,8 +567,8 @@
     "channels": [
       [
         "Google LSA",
-        1,
-        1,
+        2,
+        2,
         0,
         0
       ],
@@ -581,8 +581,8 @@
       ],
       [
         "Google (self-reported; LSA/Paid/Organic unknown)",
-        3,
-        3,
+        4,
+        4,
         0,
         0
       ],
@@ -595,10 +595,10 @@
       ],
       [
         "Organic Search",
+        1,
+        1,
         0,
-        0,
-        0,
-        null
+        0
       ],
       [
         "Meta",
@@ -616,8 +616,8 @@
       ],
       [
         "AI assistant / ChatGPT (self-reported)",
-        1,
-        1,
+        2,
+        2,
         0,
         0
       ],
@@ -630,10 +630,10 @@
       ],
       [
         "Referral",
+        1,
+        1,
         0,
-        0,
-        0,
-        null
+        0
       ],
       [
         "Directory",
@@ -658,8 +658,8 @@
       ],
       [
         "Unknown",
-        2,
-        2,
+        5,
+        5,
         0,
         0
       ]
@@ -667,15 +667,15 @@
     "services": [
       [
         "Initial Case Assessment (ICA)",
-        3,
-        3,
+        6,
+        6,
         0,
         0
       ],
       [
         "Employee Rights Assessment (ERA)",
-        4,
-        4,
+        8,
+        8,
         0,
         0
       ],
@@ -702,10 +702,10 @@
       ],
       [
         "Trust Drafting",
+        1,
+        1,
         0,
-        0,
-        0,
-        null
+        0
       ],
       [
         "Will, POA & AHCD",
@@ -904,19 +904,19 @@
     "audit": [
       [
         "Audit rows",
-        1028
+        1037
       ],
       [
         "Skeleton audit rows",
-        452
+        453
       ],
       [
         "Skeleton rows older than 7 days",
-        450
+        452
       ],
       [
         "Review flags",
-        318
+        319
       ],
       [
         "Fail flags",
@@ -932,11 +932,11 @@
       ],
       [
         "Missed consults without an audit row",
-        8
+        4
       ],
       [
         "Off-calendar consults pending review",
-        25
+        26
       ],
       [
         "DocuSign and CRM mismatches",
@@ -946,9 +946,9 @@
     "tracker": [
       [
         "Total Leads (MQL)",
-        19,
-        1,
-        "2026-12-01"
+        39,
+        2,
+        "2026-12-02"
       ],
       [
         "- Organic Search",
@@ -1012,93 +1012,93 @@
       ],
       [
         "Google LSA Leads",
-        4,
-        1,
-        "2026-12-01"
+        5,
+        2,
+        "2026-12-02"
       ],
       [
         "Website Form Fill Leads",
-        1,
-        1,
-        "2026-12-01"
+        2,
+        2,
+        "2026-12-02"
       ],
       [
         "Website Click to Call Leads",
-        1,
-        1,
-        "2026-12-01"
+        2,
+        2,
+        "2026-12-02"
       ],
       [
         "Website Click to Mail Leads",
         0,
-        1,
-        "2026-12-01"
+        2,
+        "2026-12-02"
       ],
       [
         "Total Web Traffic",
-        3,
-        1,
-        "2026-12-01"
+        5,
+        2,
+        "2026-12-02"
       ],
       [
         "CallRail Calls",
-        5,
-        1,
-        "2026-12-01"
+        7,
+        2,
+        "2026-12-02"
       ],
       [
         "CallRail Texts",
         0,
-        1,
-        "2026-12-01"
+        2,
+        "2026-12-02"
       ],
       [
         "CallRail Form Submissions",
-        1,
-        1,
-        "2026-12-01"
+        2,
+        2,
+        "2026-12-02"
       ],
       [
         "Google LSA Leads (Litigation)",
         0,
-        1,
-        "2026-12-01"
+        2,
+        "2026-12-02"
       ],
       [
         "Trust Litigation Engagements Signed",
         0,
-        1,
-        "2026-12-01"
+        2,
+        "2026-12-02"
       ],
       [
         "Other Legal Service Contracts",
         0,
-        1,
-        "2026-12-01"
+        2,
+        "2026-12-02"
       ],
       [
         "Google LSA (Employment Law)",
         0,
-        1,
-        "2026-12-01"
+        2,
+        "2026-12-02"
       ],
       [
         "Intaker Leads",
-        0,
-        1,
-        "2026-12-01"
+        4,
+        2,
+        "2026-12-02"
       ],
       [
         "Smith.ai New Lead calls (KPI row 18)",
-        18,
-        1,
-        "2026-12-01"
+        28,
+        2,
+        "2026-12-02"
       ],
       [
         "Smith.ai Initial Consult Appointments Set",
-        11,
-        1,
-        "2026-12-01"
+        17,
+        2,
+        "2026-12-02"
       ],
       [
         "Initial Consults Scheduled",
@@ -1115,32 +1115,32 @@
       [
         "Initial Engagement Agreements Signed",
         1,
-        1,
-        "2026-12-01"
+        2,
+        "2026-12-02"
       ],
       [
         "Initial invoices paid (tracker units)",
         1,
-        1,
-        "2026-12-01"
+        2,
+        "2026-12-02"
       ],
       [
         "Meta Ads Spend ($)",
-        36.39,
-        1,
-        "2026-12-01"
+        65.7,
+        2,
+        "2026-12-02"
       ],
       [
         "ChatGPT Ads Spend ($)",
-        44,
-        1,
-        "2026-12-01"
+        81.84,
+        2,
+        "2026-12-02"
       ],
       [
         "Meta Ads Leads",
         1,
-        1,
-        "2026-12-01"
+        2,
+        "2026-12-02"
       ],
       [
         "ChatGPT Ads Leads",
@@ -1151,16 +1151,6 @@
     ],
     "periods": {
       "daily": [
-        {
-          "start": "2026-11-04",
-          "days": 1,
-          "new_lead_calls": 13,
-          "appointments": 6,
-          "scheduled": 6,
-          "held": 5,
-          "signups": 0.5,
-          "paid_units": 0.5
-        },
         {
           "start": "2026-11-05",
           "days": 1,
@@ -1430,6 +1420,16 @@
           "held": 12,
           "signups": 1,
           "paid_units": 1
+        },
+        {
+          "start": "2026-12-02",
+          "days": 1,
+          "new_lead_calls": 10,
+          "appointments": 6,
+          "scheduled": null,
+          "held": null,
+          "signups": 0,
+          "paid_units": 0
         }
       ],
       "weekly": [
@@ -1545,9 +1545,9 @@
         },
         {
           "start": "2026-11-30",
-          "days": 2,
-          "new_lead_calls": 32,
-          "appointments": 20,
+          "days": 3,
+          "new_lead_calls": 42,
+          "appointments": 26,
           "scheduled": 22,
           "held": 19,
           "signups": 3,
@@ -1667,9 +1667,9 @@
         },
         {
           "start": "2026-12-01",
-          "days": 1,
-          "new_lead_calls": 18,
-          "appointments": 11,
+          "days": 2,
+          "new_lead_calls": 28,
+          "appointments": 17,
           "scheduled": 13,
           "held": 12,
           "signups": 1,
@@ -1709,9 +1709,9 @@
         },
         {
           "start": "2026-10-01",
-          "days": 62,
-          "new_lead_calls": 574,
-          "appointments": 344,
+          "days": 63,
+          "new_lead_calls": 584,
+          "appointments": 350,
           "scheduled": 367,
           "held": 261,
           "signups": 38.0,
@@ -1731,9 +1731,9 @@
         },
         {
           "start": "2026-01-01",
-          "days": 335,
-          "new_lead_calls": 2174,
-          "appointments": 1282,
+          "days": 336,
+          "new_lead_calls": 2184,
+          "appointments": 1288,
           "scheduled": 1052,
           "held": 934,
           "signups": 161.0,
@@ -1754,7 +1754,7 @@
       ],
       [
         "Organic Search",
-        22,
+        21,
         4
       ],
       [
@@ -1792,9 +1792,9 @@
       [
         "Total calls (all Smith.ai calls)",
         "number",
-        47,
+        50,
         411,
-        446,
+        453,
         466,
         "ON PACE",
         []
@@ -1802,10 +1802,10 @@
       [
         "New leads",
         "number",
-        18,
+        28,
         262,
-        282,
-        294,
+        285,
+        290,
         "ON PACE",
         [
           136,
@@ -1819,16 +1819,16 @@
           278,
           294,
           262,
-          18
+          28
         ]
       ],
       [
         "New leads to booked",
         "percent",
-        0.6111111111111112,
+        0.6071428571428571,
         0.6106870229007634,
         0.6,
-        0.5986394557823129,
+        0.6,
         "ON TARGET",
         [
           0.6102941176470589,
@@ -1842,16 +1842,16 @@
           0.5719424460431655,
           0.5884353741496599,
           0.6106870229007634,
-          0.6111111111111112
+          0.6071428571428571
         ]
       ],
       [
         "Booked by Smith.ai",
         "number",
-        11,
+        17,
         160,
-        169,
-        176,
+        171,
+        174,
         "ON PACE",
         [
           83,
@@ -1865,7 +1865,7 @@
           159,
           173,
           160,
-          11
+          17
         ]
       ],
       [
@@ -1874,8 +1874,8 @@
         13,
         185,
         172,
-        184,
-        "ON PACE",
+        171,
+        "NEAR",
         [
           0,
           20,
@@ -1897,7 +1897,7 @@
         0.9230769230769231,
         0.8,
         0.8,
-        0.7608695652173914,
+        0.7602339181286549,
         "ON TARGET",
         [
           null,
@@ -1920,7 +1920,7 @@
         12,
         148,
         126,
-        140,
+        130,
         "ON PACE",
         [
           60,
@@ -1940,10 +1940,10 @@
       [
         "Agreements sent (for consults in the period)",
         "number",
-        0,
-        87,
-        72,
-        67,
+        4,
+        89,
+        74,
+        71,
         "NEAR",
         [
           0,
@@ -1956,8 +1956,8 @@
           36,
           59,
           63,
-          87,
-          0
+          89,
+          4
         ]
       ],
       [
@@ -1965,8 +1965,8 @@
         "percent",
         0.08333333333333333,
         0.16216216216216217,
-        0.2,
-        0.14285714285714285,
+        0.15,
+        0.14615384615384616,
         "BELOW",
         [
           0.23333333333333334,
@@ -1989,8 +1989,8 @@
         1,
         24,
         20,
-        20,
-        "ON PACE",
+        19,
+        null,
         [
           14,
           14,
@@ -2011,7 +2011,7 @@
       [
         "Days in window",
         "number",
-        2,
+        3,
         30,
         60,
         90,
@@ -2022,79 +2022,79 @@
         "Window start",
         "date",
         "2026-12-01",
-        "2026-11-02",
-        "2026-10-03",
-        "2026-09-03",
+        "2026-11-03",
+        "2026-10-04",
+        "2026-09-04",
         null,
         null
       ],
       [
         "Window end",
         "date",
+        "2026-12-03",
         "2026-12-02",
-        "2026-12-01",
-        "2026-12-01",
-        "2026-12-01",
+        "2026-12-02",
+        "2026-12-02",
         null,
         null
       ],
       [
         "Total calls (all Smith.ai calls)",
         "number",
-        47,
-        434,
-        856,
+        50,
+        432,
+        860,
         "n/a",
-        428,
+        430,
         null
       ],
       [
         "New leads",
         "number",
-        18,
-        274,
-        548,
-        828,
-        274,
-        276
+        28,
+        271,
+        547,
+        822,
+        273.5,
+        274
       ],
       [
         "New leads to booked",
         "percent",
-        0.6111111111111112,
-        0.6204379562043796,
-        0.6040145985401459,
-        0.5942028985507246,
+        0.6071428571428571,
+        0.6273062730627307,
+        0.6087751371115173,
+        0.597323600973236,
         null,
         null
       ],
       [
         "Booked by Smith.ai",
         "number",
-        11,
+        17,
         170,
-        331,
-        492,
-        165.5,
-        164
+        333,
+        491,
+        166.5,
+        163.7
       ],
       [
         "On the Lawmatics calendar (all booking sources)",
         "number",
         13,
-        190,
-        362,
-        491,
         181,
-        163.7
+        356,
+        486,
+        178,
+        162
       ],
       [
         "Booked to held",
         "percent",
         0.9230769230769231,
-        0.8105263157894737,
-        0.712707182320442,
-        0.7393075356415478,
+        0.8066298342541437,
+        0.7134831460674157,
+        0.7366255144032922,
         null,
         null
       ],
@@ -2102,29 +2102,29 @@
         "Held",
         "number",
         12,
-        154,
-        258,
-        363,
-        129,
-        121
+        146,
+        254,
+        358,
+        127,
+        119.3
       ],
       [
         "Agreements sent (for consults in the window)",
         "number",
-        0,
-        83,
-        148,
-        205,
-        74,
-        68.3
+        4,
+        85,
+        153,
+        210,
+        76.5,
+        70
       ],
       [
         "Held to signed",
         "percent",
         0.08333333333333333,
-        0.16233766233766234,
-        0.14728682170542637,
-        0.15977961432506887,
+        0.17123287671232876,
+        0.14960629921259844,
+        0.16201117318435754,
         null,
         null
       ],
@@ -2142,11 +2142,11 @@
         "Sign-ups matched to a consult (by signing date)",
         "number",
         1,
-        20,
-        31,
-        50,
-        15.5,
-        16.7
+        21,
+        32,
+        51,
+        16,
+        17
       ],
       [
         "Avg days, consult held to signed",
@@ -2172,9 +2172,9 @@
         "Sign-ups with a send date on file",
         "number",
         1,
-        15,
-        15,
-        15,
+        16,
+        16,
+        16,
         null,
         null
       ]
@@ -2182,13 +2182,13 @@
     "rep_scorecard": [
       [
         "Rep 1",
-        6,
-        6,
+        13,
+        13,
         1,
         0,
         0,
         0,
-        51,
+        47,
         [
           0,
           0,
@@ -2200,19 +2200,19 @@
           0,
           1,
           31,
-          99,
-          6
+          101,
+          13
         ]
       ],
       [
         "Rep 2",
-        3,
-        3,
+        4,
+        4,
         1,
         0,
         0,
         0,
-        48,
+        51,
         [
           0,
           0,
@@ -2225,7 +2225,7 @@
           50,
           51,
           44,
-          3
+          4
         ]
       ],
       [
@@ -2422,13 +2422,13 @@
       ],
       [
         "Firm",
-        10,
-        10,
+        18,
+        18,
         1,
         0,
         0,
         0,
-        49.2,
+        47.9,
         [
           0,
           20,
@@ -2440,8 +2440,8 @@
           81,
           85,
           107,
-          146,
-          10
+          148,
+          18
         ]
       ]
     ],
@@ -2624,7 +2624,7 @@
           2,
           1,
           3,
-          0.07894736842105263,
+          0.08108108108108109,
           3,
           0,
           0
@@ -2635,7 +2635,7 @@
           2,
           7,
           9,
-          0.23684210526315788,
+          0.24324324324324326,
           9,
           0,
           0
@@ -2646,7 +2646,7 @@
           2,
           0,
           2,
-          0.05263157894736842,
+          0.05405405405405406,
           2,
           0,
           0
@@ -2654,12 +2654,12 @@
         [
           "Organic Search",
           0,
-          11,
+          10,
           3,
-          14,
-          0.3684210526315789,
+          13,
+          0.35135135135135137,
           3,
-          11,
+          10,
           0
         ],
         [
@@ -2668,7 +2668,7 @@
           3,
           2,
           5,
-          0.13157894736842105,
+          0.13513513513513514,
           4,
           1,
           0
@@ -2679,7 +2679,7 @@
           1,
           0,
           1,
-          0.02631578947368421,
+          0.02702702702702703,
           1,
           0,
           0
@@ -2701,7 +2701,7 @@
           2,
           0,
           2,
-          0.05263157894736842,
+          0.05405405405405406,
           1,
           1,
           0
@@ -2712,7 +2712,7 @@
           1,
           0,
           1,
-          0.02631578947368421,
+          0.02702702702702703,
           1,
           0,
           0
@@ -2723,7 +2723,7 @@
           1,
           0,
           1,
-          0.02631578947368421,
+          0.02702702702702703,
           0,
           0,
           1
@@ -2731,21 +2731,21 @@
         [
           "Firm",
           0,
-          25,
-          13,
-          38,
-          1,
           24,
           13,
+          37,
+          1,
+          24,
+          12,
           1
         ],
         [
           "Lawmatics Source blank, wrong or unverified",
           0,
-          21,
+          20,
           9,
-          30,
-          0.7894736842105263,
+          29,
+          0.7837837837837838,
           null,
           null,
           null
@@ -2753,9 +2753,9 @@
         [
           "Share verified by a system record",
           null,
-          0.6,
+          0.625,
           0.6923076923076923,
-          0.631578947368421,
+          0.6486486486486487,
           null,
           null,
           null,
@@ -2897,14 +2897,14 @@
         0,
         0,
         1,
-        2,
+        1,
         0,
         0,
         0,
         0,
         0,
         0,
-        3
+        2
       ],
       [
         "Not recorded",
@@ -2925,14 +2925,14 @@
         3,
         9,
         2,
-        14,
+        13,
         5,
         1,
         0,
         2,
         1,
         1,
-        38
+        37
       ]
     ],
     "marketing": {
@@ -2945,8 +2945,8 @@
         [
           "Google LSA",
           0,
-          1,
-          1,
+          2,
+          2,
           0,
           null,
           null,
@@ -3010,8 +3010,8 @@
         [
           "Paid media total",
           0,
-          3,
-          3,
+          4,
+          4,
           0,
           null,
           null,
@@ -3036,8 +3036,8 @@
         [
           "All paid marketing (media + agency)",
           0,
-          3,
-          3,
+          4,
+          4,
           0,
           null,
           null,
@@ -3062,21 +3062,21 @@
         [
           "Organic search",
           0,
-          1,
-          1,
+          2,
+          2,
           0,
           null,
           null,
           null,
-          24,
-          24,
+          23,
+          23,
           0
         ],
         [
           "AI assistant / ChatGPT (organic)",
           0,
-          1,
-          1,
+          2,
+          2,
           0,
           null,
           null,
@@ -3088,8 +3088,8 @@
         [
           "Referral / directory",
           0,
-          0,
-          0,
+          1,
+          1,
           0,
           null,
           null,
@@ -3114,8 +3114,8 @@
         [
           "Google (unverified: LSA, Ads or organic)",
           0,
-          3,
-          3,
+          4,
+          4,
           0,
           null,
           null,
@@ -3127,8 +3127,8 @@
         [
           "Unknown",
           0,
-          2,
-          2,
+          5,
+          5,
           0,
           null,
           null,
@@ -3166,14 +3166,14 @@
         [
           "All sources (firm)",
           0,
-          10,
-          10,
+          18,
+          18,
           0,
           null,
           null,
           null,
-          83,
-          83,
+          82,
+          82,
           0
         ]
       ],
@@ -3311,11 +3311,11 @@
       ]
     },
     "intake": {
-      "prep_upcoming": 11,
-      "prep_past": 524,
-      "journey_classified": 1265,
-      "journey_booked": 501,
-      "referrals_logged": 97,
+      "prep_upcoming": 9,
+      "prep_past": 530,
+      "journey_classified": 1268,
+      "journey_booked": 504,
+      "referrals_logged": 98,
       "booking_gaps_reviewed": 30
     }
   }
