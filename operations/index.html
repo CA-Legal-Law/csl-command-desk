@@ -6,14 +6,16 @@
 <script src="../meta-ads.js?v=851108715a89" defer></script>
 <script src="../monthly-consultations.js?v=14f149074e98" defer></script>
 <script src="../make-activity.js?v=3a4a77c089c8" defer></script>
-<script src="../operations.js?v=cdabd0c1dfe2" defer></script>
+<script src="../operations.js?v=6c9ffb44381c" defer></script>
+<link rel="stylesheet" href="../weekly-review.css?v=8b3a0f2e2f84">
+<script src="../weekly-review.js?v=e946aa237800" defer></script>
 <style></style></head><body>
 <a class="skip" href="#main">Skip to scorecard</a>
 <header class="site-header">
   <div class="shell header-inner">
     <a class="brand" href="../">Corcoran Smith Law <span>Command Desk</span></a>
     <nav aria-label="Scorecard sections">
-      <a href="#overview">Overview</a><a href="#monthly-bookings">Monthly bookings</a><a href="#kpi-windows">KPI Windows</a><a href="#reps">Rep Scorecard</a><a href="#search">Search Console</a><a href="#analytics">GA4</a><a href="#automation">Make activity</a><a href="#marketing-roi">Marketing ROI</a>
+      <a href="#overview">Overview</a><a href="#weekly-review">Weekly review</a><a href="#monthly-bookings">Monthly bookings</a><a href="#kpi-windows">KPI Windows</a><a href="#reps">Rep Scorecard</a><a href="#search">Search Console</a><a href="#analytics">GA4</a><a href="#automation">Make activity</a><a href="#marketing-roi">Marketing ROI</a>
       <details class="report-menu"><summary>All reports</summary>
         <div class="report-menu-grid">
           <div><strong>Marketing</strong><a href="#search">Search Console</a><a href="#analytics">Google Analytics</a><a href="#meta-ads">Meta Ads</a><a href="#activity">Acquisition and spend</a><a href="#channels">Lead Channel</a><a href="#source-attribution">Sign-Up Source Attribution</a><a href="#workbook-marketing">Workbook Marketing</a><a href="#lead-type-channel">Sign-Ups by Lead Type and Channel</a><a href="#attribution">Attribution log totals</a></div>
@@ -32,6 +34,20 @@
     </div>
     <div id="highlights" class="highlights" aria-label="Scorecard highlights"></div>
   </section>
+<section id="weekly-review" class="weekly-review panel report-section" aria-labelledby="weekly-title">
+  <h2 id="weekly-title">Weekly operating review</h2>
+  <p data-weekly-status class="caption" role="status">Loading complete reporting periods…</p>
+  <div data-weekly-outlook class="weekly-pulse" aria-label="Current operating outlook"></div>
+  <details>
+    <summary>Review the three operating priorities</summary>
+    <ol data-weekly-priorities class="weekly-priorities"></ol>
+  </details>
+  <details>
+    <summary>Compare the week, 30 days, and month to date</summary>
+    <div data-weekly-table></div>
+    <p class="caption">Attendance requires recorded evidence. Linked paid sales follow the scheduled booking date and can accrue for 30 days. Clio first payments follow payment date. Dialpad counts logged outbound attempts. Advertising response uses platform definitions.</p>
+  </details>
+</section>
   <div class="split">
     <section id="funnel" class="panel" aria-labelledby="funnel-title">
       <h2 id="funnel-title">Lead Funnel, Top to Bottom</h2>

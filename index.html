@@ -9,15 +9,18 @@
 <script src="meta-ads.js?v=851108715a89" defer></script>
 <script src="monthly-consultations.js?v=14f149074e98" defer></script>
 <link rel="stylesheet" href="command-desk.css?v=218765aa0b85">
-<script src="command-desk.js?v=92dc370d6458" defer></script>
+<script src="command-desk.js?v=a62fffbe8877" defer></script>
 <script src="dashboard.js?v=f8abff7aa56b" defer></script>
 <script src="make-activity.js?v=3a4a77c089c8" defer></script>
+<link rel="stylesheet" href="weekly-review.css?v=8b3a0f2e2f84">
+<script src="weekly-review.js?v=e946aa237800" defer></script>
 <style></style></head><body>
 <a href="#overview" class="skip">Skip to dashboard content</a>
 <aside class="desk-rail">
   <div class="desk-brand" aria-label="Corcoran Smith Law"><span class="desk-monogram" aria-hidden="true">CS</span><span class="desk-brand-name">Corcoran<br>Smith Law</span></div>
   <nav aria-label="Command Desk navigation">
     <a href="#overview" aria-current="location">Overview</a>
+    <a href="#weekly-review">Weekly review</a>
     <a href="#acquisition">Acquisition</a>
     <a href="#lead-to-close">Intake &amp; sales</a>
     <a href="#monthly-bookings">Monthly bookings</a>
@@ -58,6 +61,20 @@
       <a class="desk-link" href="#improvements">Improvement plan <span aria-hidden="true">↗</span></a>
     </section>
   </div>
+</section>
+<section id="weekly-review" class="weekly-review desk-panel" aria-labelledby="weekly-title">
+  <h2 id="weekly-title">Weekly operating review</h2>
+  <p data-weekly-status class="caption" role="status">Loading complete reporting periods…</p>
+  <div data-weekly-outlook class="weekly-pulse" aria-label="Current operating outlook"></div>
+  <details>
+    <summary>Review the three operating priorities</summary>
+    <ol data-weekly-priorities class="weekly-priorities"></ol>
+  </details>
+  <details>
+    <summary>Compare the week, 30 days, and month to date</summary>
+    <div data-weekly-table></div>
+    <p class="caption">Attendance requires recorded evidence. Linked paid sales follow the scheduled booking date and can accrue for 30 days. Clio first payments follow payment date. Dialpad counts logged outbound attempts. Advertising response uses platform definitions.</p>
+  </details>
 </section>
 <section class="section" id="acquisition" aria-labelledby="acquisition-title">
   <div class="section-head"><h2 id="acquisition-title">Acquisition performance</h2><p>Spend and response by channel</p></div>

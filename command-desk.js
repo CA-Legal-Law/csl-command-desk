@@ -249,6 +249,7 @@
     } catch {
       document.querySelector('[data-make-activity]').textContent = 'Workflow activity is unavailable.';
     }
+    window.CSLWeekly?.render(metrics, sheet);
     acquisition(metrics, sheet);
     workbookBrief(sheet);
     attention(metrics, sheet, latest);
@@ -257,6 +258,7 @@
   }
 
   function unavailable() {
+    window.CSLWeekly?.render(null);
     $('desk-updated').textContent = 'Metrics unavailable';
     $('desk-booking-summary').textContent = 'Reload to retry.';
     $('desk-workbook-period').textContent = 'Metrics unavailable';

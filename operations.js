@@ -323,6 +323,7 @@
     const tracker = reports.tracker || Object.entries(activity).map(([name,item]) => [name.replaceAll('_',' '),item.total,item.days,item.latest]);
     table('activity-table',['Metric','Total','Days','Through'],tracker.map(([label,total,days,latest]) =>
       ({label,cells:[text(total,/spend/i.test(label) ? money : number),text(days),latest ? date(latest) : '—']})));
+    metrics.then(snapshot => window.CSLWeekly?.render(snapshot, data)).catch(() => {});
     document.body.dataset.scorecardLoaded = 'true';
   }
 
@@ -347,6 +348,7 @@
   metrics.then(window.CSLConsultations?.render).catch(() => {
     document.querySelector('[data-calendar-status]').textContent = 'The monthly calendar report is unavailable.';
   });
+  metrics.then(snapshot => window.CSLWeekly?.render(snapshot)).catch(() => window.CSLWeekly?.render(null));
   metrics.then(renderMarketing).catch(() => { $('analytics-state').textContent = 'Marketing figures are unavailable.'; });
   metrics.then(metrics => {
     const clio = metrics.clio;

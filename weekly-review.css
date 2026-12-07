@@ -1,0 +1,20 @@
+.weekly-review { margin-block: 26px; min-width: 0; }
+.weekly-review .weekly-table { overflow-x: auto; max-width: 100%; }
+.weekly-review table { width: 100%; border-collapse: collapse; font-size: 12px; }
+.weekly-review th, .weekly-review td { padding: 8px 10px; text-align: left; vertical-align: top; }
+.weekly-review th[scope="row"] { min-width: 185px; white-space: normal; background: transparent; }
+.weekly-review th[scope="rowgroup"] { padding-top: 12px; background: #e9f0eb; color: #234b3f; }
+.weekly-review td { min-width: 96px; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.weekly-review td small, .weekly-review th small, .weekly-pulse small { display: block; font-size: 10px; font-weight: 500; color: #52645a; }
+.weekly-pulse { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 8px; margin: 12px 0; }
+.weekly-pulse div { padding: 8px 10px; border: 1px solid #dce4dc; border-radius: 6px; }
+.weekly-pulse span { display: block; font-size: 11px; font-weight: 650; }
+.weekly-pulse strong { display: block; font-size: clamp(18px, 2.1vw, 26px); font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
+.weekly-review summary { cursor: pointer; font-weight: 650; }
+@media (max-width: 440px) {
+  .weekly-pulse div { padding: 6px; }
+  .weekly-pulse span, .weekly-pulse small { line-height: 1.4; }
+}
+
+.weekly-priorities { margin: 8px 0 12px; padding-inline-start: 22px; font-size: 13px; }
+.weekly-priorities li + li { margin-top: 5px; }
