@@ -57,10 +57,22 @@
       ['Calls with a price objection', smith.price_objection],
       ['Calls requesting free or pro bono service', smith.free_service],
       ['Calls with a fetched transcript', smith.transcript_fetched],
-      ['Calls linked to a Lawmatics prospect ID', smith.linked],
+      ['Calls linked to a Lawmatics prospect', smith.linked],
+      ...(Number.isFinite(smith.calendar_matched) ? [
+        ['Linked through a confirmed Lawmatics calendar association', smith.calendar_matched],
+        ['Linked through a newly created Lawmatics prospect', smith.intake_matched],
+        ['Linked by a prospect ID already recorded on the call', smith.recorded],
+        ['Calls with conflicting candidate prospects', smith.ambiguous],
+        ['Calls without enough evidence to match', smith.unmatched],
+      ] : []),
     ]));
-    const notes = element('p', 'Smith.ai dispositions describe call records. A calendar entry verifies a booking and Clio verifies applied payments.');
+    const notes = element('p', 'Smith.ai dispositions describe call records. New matches require exact name and phone plus a corroborating Lawmatics calendar association or a newly created prospect. The reports publish aggregate counts. Clio verifies payments.');
     notes.className = 'caption';
+    if (smith.match_status === 'unavailable') {
+      const unavailable = element('p', 'Lawmatics matching could not refresh. The link count shows IDs recorded on the source calls.');
+      unavailable.className = 'caption';
+      lines.push(unavailable);
+    }
     lines.push(notes, table(['Operational queue', 'Count'], [
       ['Upcoming consultations in Pre-Consult Prep', intake.prep_upcoming],
       ['Missed consultations without an audit record', audit['Missed consults without an audit row']],

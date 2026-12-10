@@ -1,7 +1,7 @@
 {
   "source": {
     "kind": "google_sheets",
-    "at": "2026-12-09T22:37:04.396976+00:00",
+    "at": "2026-12-10T00:18:21.346676+00:00",
     "status": "current"
   },
   "period": {
@@ -30,16 +30,22 @@
       "start_date": "2026-11-10",
       "end_date": "2026-12-09",
       "last_activity": "2026-12-09",
-      "calls": 414,
-      "booked": 191,
-      "message_only": 210,
+      "calls": 416,
+      "booked": 192,
+      "message_only": 211,
       "declined": 13,
       "unclassified": 0,
-      "linked": 0,
-      "screened": 155,
+      "linked": 188,
+      "screened": 156,
       "price_objection": 13,
       "free_service": 9,
-      "transcript_fetched": 399
+      "transcript_fetched": 401,
+      "recorded": 0,
+      "calendar_matched": 131,
+      "intake_matched": 57,
+      "ambiguous": 0,
+      "unmatched": 228,
+      "match_status": "verified"
     },
     "health": {
       "status": "not_configured",
@@ -131,7 +137,7 @@
       [
         "Total calls (all Smith.ai calls)",
         "number",
-        139,
+        141,
         411,
         441,
         463
@@ -213,7 +219,7 @@
       [
         "Total calls (all Smith.ai calls)",
         "number",
-        139,
+        141,
         428,
         837,
         1302
@@ -447,7 +453,7 @@
       [
         "Consults booked for the next 7 days",
         "number",
-        19,
+        20,
         null,
         41
       ],
@@ -932,7 +938,7 @@
       ],
       [
         "Missed consults without an audit row",
-        9
+        10
       ],
       [
         "Off-calendar consults pending review",
@@ -1792,7 +1798,7 @@
       [
         "Total calls (all Smith.ai calls)",
         "number",
-        139,
+        141,
         411,
         441,
         463,
@@ -2041,7 +2047,7 @@
       [
         "Total calls (all Smith.ai calls)",
         "number",
-        139,
+        141,
         428,
         837,
         1302,
@@ -3312,10 +3318,10 @@
     },
     "intake": {
       "prep_upcoming": 17,
-      "prep_past": 584,
-      "journey_classified": 1357,
-      "journey_booked": 549,
-      "referrals_logged": 112,
+      "prep_past": 585,
+      "journey_classified": 1359,
+      "journey_booked": 550,
+      "referrals_logged": 114,
       "booking_gaps_reviewed": 30
     }
   }
