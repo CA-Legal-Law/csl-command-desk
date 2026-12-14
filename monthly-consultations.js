@@ -3,6 +3,7 @@
   const month = new Intl.DateTimeFormat('en-US', {month: 'short', year: 'numeric', timeZone: 'UTC'});
   const day = new Intl.DateTimeFormat('en-US', {dateStyle: 'medium', timeZone: 'UTC'});
   const metric = value => Number.isFinite(value) ? CSLData.FMT.int(value) : '—';
+  const rate = (paid, kept) => kept > 0 && Number.isFinite(paid) ? CSLData.FMT.pct1(paid / kept) : '—';
   const cell = (tag, text) => {
     const element = document.createElement(tag);
     element.textContent = text;
@@ -23,7 +24,8 @@
     status.textContent = `As of ${asOf}${source.status === 'stale' ? ' · Needs refresh' : ''}`;
     const table = document.createElement('table');
     const heading = table.createTHead().insertRow();
-    for (const label of ['Scheduled month', 'Bookings', 'Kept', 'Paid sales', 'Kept to paid',
+    for (const label of ['Scheduled month', 'Bookings', 'Kept', 'Paid within 30 days', 'Kept to paid (30 days)',
+      'Paid within 90 days', 'Kept to paid (90 days)',
       'Canceled', 'Recorded not kept', 'Attendance unconfirmed', 'Upcoming']) {
       const header = cell('th', label);
       header.scope = 'col';
@@ -34,8 +36,8 @@
       const line = body.insertRow();
       const period = cell('th', month.format(new Date(row.month + '-01T00:00:00Z')));
       period.scope = 'row';
-      const keptToPaid = row.kept > 0 && Number.isFinite(row.kept_and_paid) ? CSLData.FMT.pct1(row.kept_and_paid / row.kept) : '—';
-      line.append(period, ...[metric(row.booked), metric(row.kept), metric(row.paid), keptToPaid,
+      line.append(period, ...[metric(row.booked), metric(row.kept), metric(row.paid), rate(row.kept_and_paid, row.kept),
+        metric(row.paid_90d), rate(row.kept_and_paid_90d, row.kept),
         metric(row.canceled), metric(row.no_show), metric(row.unconfirmed), metric(row.upcoming)].map(text => cell('td', text)));
     }
     section.querySelector('[data-calendar-months]').replaceChildren(table);

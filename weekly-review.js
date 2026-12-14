@@ -76,7 +76,8 @@
         ['Confirmed kept / uncanceled', operation('monthly_consultations', showRate, 'pct1')],
         ['Canceled', operation('monthly_consultations', row => row.canceled)],
         ['Attendance unconfirmed', operation('monthly_consultations', row => row.unconfirmed)],
-        ['Linked paid sales · booking cohort', operation('monthly_consultations', row => row.paid)],
+        ['Linked paid sales within 30 days', operation('monthly_consultations', row => row.paid)],
+        ['Linked paid sales within 90 days', operation('monthly_consultations', row => row.paid_90d)],
       ]],
       ['Collections and matter delivery', [
         ['Applied collections · Clio', operation('clio', row => row.collections, 'usd2')],

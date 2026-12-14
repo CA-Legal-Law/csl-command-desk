@@ -79,14 +79,16 @@
     selected.disabled = false;
     selected.value = latestComplete.month;
 
-    const series = [['booked', 'Booked'], ['kept', 'Confirmed kept'], ['paid', 'Linked paid sales']];
+    const series = [['booked', 'Booked'], ['kept', 'Confirmed kept'], ['paid', 'Paid within 30 days']];
     function renderMonth() {
       const index = months.findIndex(row => row.month === selected.value);
       if (index < 0) return;
       const row = months[index];
       const keptToPaid = ratio(row.kept_and_paid, row.kept);
+      const keptToPaid90 = ratio(row.kept_and_paid_90d, row.kept);
       $('desk-booking-summary').innerHTML = `<div class="desk-booking-stats">${[...series.map(([key, label]) =>
-        [label, number(row[key])]), ['Kept to paid', number(keptToPaid, 'pct1')]].map(([label, value]) =>
+        [label, number(row[key])]), ['Kept to paid (30 days)', number(keptToPaid, 'pct1')],
+        ['Paid within 90 days', number(row.paid_90d)], ['Kept to paid (90 days)', number(keptToPaid90, 'pct1')]].map(([label, value]) =>
         `<div><strong>${value}</strong>${label}</div>`).join('')}</div>`;
       const graph = months.slice(Math.max(0, index - 5), index + 1);
       const maximum = Math.max(1, ...graph.flatMap(item => series.map(([key]) => item[key]).filter(Number.isFinite)));
@@ -103,8 +105,9 @@
         </div><div class="desk-legend">${series.map(([, label]) => `<span>${label}</span>`).join('')}</div>`;
       const [year, monthNumber] = row.month.split('-').map(Number);
       const monthEnd = Date.UTC(year, monthNumber, 0);
-      const paymentDeadline = monthEnd + (report.conversion_days || 30) * 86400000;
-      const maturity = Date.parse(report.as_of) < paymentDeadline ? ' · Payments still maturing' : '';
+      const openWindows = [report.conversion_days || 30, report.extended_conversion_days]
+        .filter(days => Number.isFinite(days) && Date.parse(report.as_of) <= monthEnd + days * 86400000);
+      const maturity = openWindows.length ? ` · ${openWindows.join('- and ')}-day payment window${openWindows.length > 1 ? 's' : ''} still open` : '';
       const warning = quality(metrics, 'monthly_consultations') === 'stale' ? ' · Needs refresh' : '';
       const unknown = Number.isFinite(row.unconfirmed) ? ` · ${number(row.unconfirmed)} attendance unconfirmed` : '';
       $('desk-cohort-note').textContent = `As of ${displayDate(report.as_of)}${unknown}${maturity}${warning}`;

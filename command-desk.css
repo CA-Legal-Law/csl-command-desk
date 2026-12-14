@@ -83,7 +83,7 @@ h3 { margin: 0 0 9px; font-size: 16px; }
 select { font: inherit; color: inherit; background: white; border: 1px solid #92a79a; border-radius: 5px; }
 .desk-period select { display: block; width: 100%; min-height: 30px; margin-top: 3px; padding: 2px 6px; }
 .desk-booking-stats, .desk-workbook-kpis { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; }
-.desk-booking-stats { padding: 10px 0; border-top: 1px solid var(--line); }
+.desk-booking-stats { grid-template-columns: repeat(3, minmax(0, 1fr)); padding: 10px 0; border-top: 1px solid var(--line); }
 .accounting-kpis { margin: 12px 0; }
 .desk-booking-stats div, .desk-workbook-kpis div { font-size: 11px; color: var(--ink-2); }
 .desk-booking-stats strong, .desk-workbook-kpis strong { display: block; font-size: 22px; line-height: 1.15; color: var(--ink); font-variant-numeric: tabular-nums; }
