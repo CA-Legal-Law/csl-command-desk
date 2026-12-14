@@ -1366,8 +1366,8 @@
     "leads_all_time": 2077,
     "leads_charged": 1791,
     "leads_ytd": 1220,
-    "ytd_spend": 32094.81,
-    "cost_per_lead_ytd": 26.31,
+    "ytd_spend": 31455.1,
+    "cost_per_lead_ytd": 25.78,
     "by_status": {
      "WIPED_OUT": 1949,
      "ACTIVE": 123,
@@ -1451,18 +1451,14 @@
      {
       "month": "2026-12",
       "cost": 1155.16
-     },
-     {
-      "month": "2026-12",
-      "cost": 639.71
      }
     ],
     "last_30d": {
-     "cost": 596.08,
-     "conversions": 4.0,
-     "clicks": 98,
-     "impressions": 984,
-     "cost_per_conv": 149.02
+     "cost": 2742.33,
+     "conversions": 48.0,
+     "clicks": 1280,
+     "impressions": 11737,
+     "cost_per_conv": 57.13
     },
     "daily_detail": {
      "start_date": "2026-11-14",
@@ -1581,30 +1577,6 @@
        "channel": "LOCAL_SERVICES",
        "spend": 183.0,
        "conversions": 2.0
-      },
-      {
-       "date": "2026-12-09",
-       "channel": "PERFORMANCE_MAX",
-       "spend": 175.08,
-       "conversions": 1.0
-      },
-      {
-       "date": "2026-12-10",
-       "channel": "PERFORMANCE_MAX",
-       "spend": 150.0,
-       "conversions": 1.0
-      },
-      {
-       "date": "2026-12-11",
-       "channel": "PERFORMANCE_MAX",
-       "spend": 121.0,
-       "conversions": 1.0
-      },
-      {
-       "date": "2026-12-12",
-       "channel": "PERFORMANCE_MAX",
-       "spend": 150.0,
-       "conversions": 1.0
       }
      ]
     },
@@ -4128,20 +4100,20 @@
    "call_share_now": 0.5019,
    "call_share_before": 0.6083
   },
-  "paid_30d": 3027.31,
-  "paid_30d_lsa": 596.08,
+  "paid_30d": 5173.56,
+  "paid_30d_lsa": 2742.33,
   "paid_30d_search": 2431.23,
   "paid_blended": {
    "search_spend_ytd": 38556.65,
-   "lsa_spend_ytd": 32094.81,
-   "total_paid_spend_ytd": 70651.46,
-   "lsa_share_of_spend": 0.4543,
+   "lsa_spend_ytd": 31455.1,
+   "total_paid_spend_ytd": 70011.75,
+   "lsa_share_of_spend": 0.4493,
    "lsa_leads_ytd": 1220,
-   "lsa_cost_per_lead": 26.31,
+   "lsa_cost_per_lead": 25.78,
    "tracked_web_leads_ytd": 1171,
    "search_cost_per_lead": 32.93,
    "all_paid_leads_ytd": 2391,
-   "blended_cost_per_lead": 29.55
+   "blended_cost_per_lead": 29.28
   },
   "current_cost_per_conv": 51.73,
   "current_cac": 1175.68,
@@ -4168,7 +4140,7 @@
   "monthly_revenue_forfeited": 3980.03
  },
  "_meta": {
-  "generated_at": "2026-12-14T21:32:46+00:00",
+  "generated_at": "2026-12-14T21:36:40+00:00",
   "generated_date": "2026-12-14",
   "review_windows": {
    "prior_week": [
@@ -4189,82 +4161,82 @@
    ]
   },
   "sources": {
-   "gsc": {
-    "status": "ok",
-    "at": "2026-12-14T21:31:26+00:00",
-    "secs": 3.9
-   },
    "ga4": {
     "status": "ok",
-    "at": "2026-12-14T21:31:27+00:00",
-    "secs": 4.1
+    "at": "2026-12-14T21:35:39+00:00",
+    "secs": 1.3
+   },
+   "gsc": {
+    "status": "ok",
+    "at": "2026-12-14T21:35:40+00:00",
+    "secs": 2.1
    },
    "callrail": {
     "status": "ok",
-    "at": "2026-12-14T21:31:34+00:00",
-    "secs": 7.4
+    "at": "2026-12-14T21:35:47+00:00",
+    "secs": 7.5
    },
-   "ads": {
+   "lawmatics": {
     "status": "ok",
-    "at": "2026-12-14T21:31:34+00:00",
-    "secs": 11.6
+    "at": "2026-12-14T21:35:51+00:00",
+    "secs": 12.0
    },
    "clio": {
     "status": "ok",
-    "at": "2026-12-14T21:31:39+00:00",
-    "secs": 16.8
+    "at": "2026-12-14T21:35:52+00:00",
+    "secs": 14.9
    },
    "qbo": {
     "status": "snapshot",
-    "at": "2026-12-14T21:31:39+00:00",
+    "at": "2026-12-14T21:35:52+00:00",
     "secs": 0.0,
     "captured_at": "2026-08-25",
     "period": "2026-01-01 to 2026-08-25"
    },
+   "ads": {
+    "status": "ok",
+    "at": "2026-12-14T21:35:52+00:00",
+    "secs": 14.9
+   },
    "gsc_cil": {
     "status": "ok",
-    "at": "2026-12-14T21:31:41+00:00",
-    "secs": 1.3
+    "at": "2026-12-14T21:35:53+00:00",
+    "secs": 0.8
    },
    "gsc_ell": {
     "status": "ok",
-    "at": "2026-12-14T21:31:42+00:00",
-    "secs": 1.4
-   },
-   "lawmatics": {
-    "status": "ok",
-    "at": "2026-12-14T21:31:46+00:00",
-    "secs": 19.4
+    "at": "2026-12-14T21:35:53+00:00",
+    "secs": 0.9
    },
    "meta_ads": {
     "status": "ok",
-    "at": "2026-12-14T21:31:50+00:00",
-    "secs": 4.1
+    "at": "2026-12-14T21:35:57+00:00",
+    "secs": 3.3
    },
    "consultations": {
     "status": "ok",
-    "at": "2026-12-14T21:32:08+00:00",
-    "secs": 26.2
+    "at": "2026-12-14T21:36:12+00:00",
+    "secs": 19.0
    },
    "intake": {
     "status": "ok",
-    "at": "2026-12-14T21:32:39+00:00",
-    "secs": 64.5
+    "at": "2026-12-14T21:36:34+00:00",
+    "secs": 43.2
    },
    "smith": {
     "status": "ok",
-    "at": "2026-12-14T21:32:39+00:00",
-    "secs": 64.6,
+    "at": "2026-12-14T21:36:34+00:00",
+    "secs": 46.9,
     "snapshot_captured_at": "2026-11-23T13:17:21-08:00"
    },
    "monthly_consultations": {
     "status": "ok",
-    "at": "2026-12-14T21:32:45+00:00",
-    "secs": 6.0
+    "at": "2026-12-14T21:36:39+00:00",
+    "secs": 5.1
    },
    "smith_linkage": {
     "status": "ok",
-    "at": "2026-12-14T21:32:46+00:00",
+    "at": "2026-12-14T21:36:40+00:00",
     "secs": 0.8
    }
   },
