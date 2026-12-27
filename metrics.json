@@ -20,17 +20,17 @@
     "closed": 3
    },
    "last_30": {
-    "start_date": "2026-11-26",
-    "end_date": "2026-12-25",
-    "collections": 130665.22,
-    "assessments": 15,
-    "first_payers": 15,
-    "opened": 17,
+    "start_date": "2026-11-27",
+    "end_date": "2026-12-26",
+    "collections": 125665.22,
+    "assessments": 14,
+    "first_payers": 14,
+    "opened": 16,
     "closed": 45
    },
    "month": {
     "start_date": "2026-12-01",
-    "end_date": "2026-12-25",
+    "end_date": "2026-12-26",
     "collections": 111667.22,
     "assessments": 9,
     "first_payers": 9,
@@ -188,8 +188,8 @@
    }
   },
   "assessment_payments_30d": {
-   "start_date": "2026-11-27",
-   "end_date": "2026-12-26",
+   "start_date": "2026-11-28",
+   "end_date": "2026-12-27",
    "count": 14
   },
   "probate_goal": {
@@ -368,19 +368,19 @@
   },
   "new_matters_last_month": 30,
   "recent_matters_window": {
-   "start_date": "2026-11-26",
-   "end_date": "2026-12-26",
+   "start_date": "2026-11-27",
+   "end_date": "2026-12-27",
    "current_day_partial": true
   },
-  "new_matters_30d": 17,
-  "new_paying_clients_30d": 15,
-  "new_matter_collected_30d": 48394.0,
-  "new_matters_prev_30d": 43,
+  "new_matters_30d": 16,
+  "new_paying_clients_30d": 14,
+  "new_matter_collected_30d": 43394.0,
+  "new_matters_prev_30d": 40,
   "collected_last_month": 139971.09,
   "last_complete_month": "2026-11",
-  "matters_total": 908,
+  "matters_total": 910,
   "matters_open": 103,
-  "matters_pending": 238,
+  "matters_pending": 240,
   "ar_total": 117196.46,
   "ar_over_90": 33319.91,
   "ar_buckets": {
@@ -422,9 +422,9 @@
     "per_matter": 1236.77
    },
    "General Civil Litigation [DO NOT USE]": {
-    "matters": 40,
+    "matters": 41,
     "collected": 53055.35,
-    "per_matter": 1326.38
+    "per_matter": 1294.03
    },
    "Employment Litigation [DO NOT USE]": {
     "matters": 22,
@@ -432,9 +432,9 @@
     "per_matter": 2311.68
    },
    "(unassigned)": {
-    "matters": 152,
+    "matters": 153,
     "collected": 37145.2,
-    "per_matter": 244.38
+    "per_matter": 242.78
    },
    "General Counsel": {
     "matters": 14,
@@ -510,15 +510,9 @@
  },
  "ads": {
   "daily_detail": {
-   "start_date": "2026-11-26",
-   "end_date": "2026-12-25",
+   "start_date": "2026-11-27",
+   "end_date": "2026-12-26",
    "daily": [
-    {
-     "date": "2026-11-26",
-     "channel": "SEARCH",
-     "spend": 6.199555,
-     "conversions": 0.0
-    },
     {
      "date": "2026-11-27",
      "channel": "SEARCH",
@@ -694,9 +688,9 @@
      "conversions": 0.0
     },
     {
-     "date": "2026-11-26",
+     "date": "2026-12-26",
      "channel": "SEARCH",
-     "spend": 15.66,
+     "spend": 28.51832,
      "conversions": 0.0
     },
     {
@@ -862,10 +856,10 @@
      "conversions": 0.0
     },
     {
-     "date": "2026-11-26",
+     "date": "2026-12-26",
      "channel": "SEARCH",
-     "spend": 19.991561,
-     "conversions": 0.0
+     "spend": 38.945832,
+     "conversions": 1.0
     },
     {
      "date": "2026-11-27",
@@ -1036,9 +1030,9 @@
      "conversions": 0.0
     },
     {
-     "date": "2026-11-26",
-     "channel": "VIDEO",
-     "spend": 11.943759,
+     "date": "2026-12-26",
+     "channel": "SEARCH",
+     "spend": 5.14,
      "conversions": 0.0
     },
     {
@@ -1200,7 +1194,7 @@
     {
      "date": "2026-12-23",
      "channel": "VIDEO",
-     "spend": 11.98538,
+     "spend": 11.972045,
      "conversions": 0.0
     },
     {
@@ -1216,9 +1210,9 @@
      "conversions": 0.0
     },
     {
-     "date": "2026-11-26",
+     "date": "2026-12-26",
      "channel": "VIDEO",
-     "spend": 11.756496,
+     "spend": 11.746258,
      "conversions": 0.0
     },
     {
@@ -1396,6 +1390,12 @@
      "conversions": 0.0
     },
     {
+     "date": "2026-12-26",
+     "channel": "VIDEO",
+     "spend": 2.480168,
+     "conversions": 0.0
+    },
+    {
      "date": "2026-12-14",
      "channel": "VIDEO",
      "spend": 5.244079,
@@ -1468,6 +1468,12 @@
      "conversions": 0.0
     },
     {
+     "date": "2026-12-26",
+     "channel": "VIDEO",
+     "spend": 9.599649,
+     "conversions": 0.0
+    },
+    {
      "date": "2026-12-23",
      "channel": "VIDEO",
      "spend": 16.25425,
@@ -1482,14 +1488,20 @@
     {
      "date": "2026-12-25",
      "channel": "VIDEO",
-     "spend": 16.570071,
+     "spend": 16.539117,
+     "conversions": 0.0
+    },
+    {
+     "date": "2026-12-26",
+     "channel": "VIDEO",
+     "spend": 16.505828,
      "conversions": 0.0
     }
    ]
   },
-  "window": "2026-11-26 to 2026-12-25",
-  "start_date": "2026-11-26",
-  "end_date": "2026-12-25",
+  "window": "2026-11-27 to 2026-12-26",
+  "start_date": "2026-11-27",
+  "end_date": "2026-12-26",
   "days": 30,
   "account_time_zone": "America/Los_Angeles",
   "currency_code": "USD",
@@ -1593,13 +1605,13 @@
     "last_30d": {
      "cost": 1439.14,
      "conversions": 19.0,
-     "clicks": 630,
-     "impressions": 5761,
+     "clicks": 626,
+     "impressions": 5644,
      "cost_per_conv": 75.74
     },
     "daily_detail": {
-     "start_date": "2026-11-26",
-     "end_date": "2026-12-25",
+     "start_date": "2026-11-27",
+     "end_date": "2026-12-26",
      "daily": [
       {
        "date": "2026-11-28",
@@ -1667,23 +1679,23 @@
     "responsiveness": {
      "window": "last 180 days",
      "measures": "MESSAGE leads only",
-     "phone_leads_not_measurable": 433,
-     "message_leads": 108,
-     "replied": 83,
-     "reply_rate": 0.7685,
+     "phone_leads_not_measurable": 432,
+     "message_leads": 107,
+     "replied": 82,
+     "reply_rate": 0.7664,
      "no_reply": 25,
      "hours_to_firm_reply": {
       "median": 440.6,
-      "p75": 805.0,
-      "p90": 1023.7
+      "p75": 801.7,
+      "p90": 992.4
      },
      "reply_bands": {
       "same_day": 6,
       "days_1_3": 11,
       "days_3_7": 9,
-      "over_a_week": 57
+      "over_a_week": 56
      },
-     "over_a_week_rate": 0.6867
+     "over_a_week_rate": 0.6829
     }
    }
   },
@@ -1691,58 +1703,58 @@
   "impression_share": [
    {
     "campaign": "Google Ads_Paid Search_Will Litigation_English_NonBrand_Conversion_Tier1_AxE",
-    "impression_share": 0.11699223976451699,
-    "lost_to_budget": 0.4595129783248595,
-    "lost_to_rank": 0.4234947819106235,
-    "cost": 1178.32,
+    "impression_share": 0.11642045757559596,
+    "lost_to_budget": 0.457575595968215,
+    "lost_to_rank": 0.426003946456189,
+    "cost": 1200.64,
     "constraint": "budget"
    },
    {
     "campaign": "Google Ads_Paid Search_Inheritance Disputes_English_NonBrand_Conversion_Tier1_AxE",
-    "impression_share": 0.1362495909239664,
-    "lost_to_budget": 0.44289298570961055,
-    "lost_to_rank": 0.42085742336642307,
-    "cost": 1142.09,
+    "impression_share": 0.13747726543275918,
+    "lost_to_budget": 0.43436396704825075,
+    "lost_to_rank": 0.42815876751899007,
+    "cost": 1165.38,
     "constraint": "budget"
    },
    {
     "campaign": "Google Ads_Paid Search_Estate Planning_English_NonBrand_Conversion_Tier1_AxE",
     "impression_share": 0.0999,
-    "lost_to_budget": 0.469241034913255,
-    "lost_to_rank": 0.4393645873692367,
-    "cost": 766.93,
+    "lost_to_budget": 0.45966443521735445,
+    "lost_to_rank": 0.44898737395136007,
+    "cost": 752.08,
     "constraint": "budget"
    }
   ],
-  "lost_to_budget_weighted": 0.4558,
-  "lost_to_rank_weighted": 0.4265,
+  "lost_to_budget_weighted": 0.4494,
+  "lost_to_rank_weighted": 0.4324,
   "conversion_actions_30d": {
-   "Contact (Google Analytics event StartConversation)": 39.0,
+   "Contact (Google Analytics event StartConversation)": 42.0,
    "ClickToCall - Website": 33.0,
    "Calls from ads - Google Search Results": 27.0,
    "First Time Phone Call": 17.0,
-   "Form Capture": 11.988869000000001,
+   "Form Capture": 12.959987000000002,
    "Local actions - Other engagements": 10.0,
-   "www.corcoransmithlaw.com (web) consultation_request": 9.0,
+   "www.corcoransmithlaw.com (web) consultation_request": 10.0,
    "Website - Intaker - Email Submitted": 7.0,
    "Local actions - Website visits": 1.0,
    "Repeat Phone Call": 1.0
   },
   "last_30d": {
-   "cost": 3087.35,
-   "conversions": 99.0,
+   "cost": 3118.1,
+   "conversions": 100.0,
    "clicks": 352,
-   "impressions": 7382
+   "impressions": 7505
   },
-  "cost_per_conv_30d": 31.19,
-  "cpc_30d": 8.77,
+  "cost_per_conv_30d": 31.18,
+  "cpc_30d": 8.86,
   "monthly": [
    {
     "month": "2025-07",
-    "cost": 151.08,
+    "cost": 144.22,
     "conversions": 0.0,
-    "clicks": 100,
-    "cpc": 1.51,
+    "clicks": 89,
+    "cpc": 1.62,
     "cost_per_conv": null
    },
    {
@@ -1875,54 +1887,54 @@
    },
    {
     "month": "2026-12",
-    "cost": 2657.3,
+    "cost": 2797.52,
     "conversions": 91.0,
-    "clicks": 301,
-    "cpc": 8.83,
-    "cost_per_conv": 29.2
+    "clicks": 316,
+    "cpc": 8.85,
+    "cost_per_conv": 30.74
    }
   ],
   "campaigns_30d": [
    {
-    "cost": 1178.32,
+    "cost": 1200.64,
     "conversions": 59.0,
-    "clicks": 147,
-    "impressions": 2930,
+    "clicks": 146,
+    "impressions": 2947,
     "name": "Google Ads_Paid Search_Will Litigation_English_NonBrand_Conversion_Tier1_AxE",
     "status": "ENABLED",
     "channel": "SEARCH",
-    "daily_budget": 40.0,
-    "cost_per_conv": 19.97
+    "daily_budget": 60.0,
+    "cost_per_conv": 20.35
    },
    {
-    "cost": 1142.09,
-    "conversions": 26.0,
-    "clicks": 101,
-    "impressions": 1769,
+    "cost": 1165.38,
+    "conversions": 27.0,
+    "clicks": 102,
+    "impressions": 1830,
     "name": "Google Ads_Paid Search_Inheritance Disputes_English_NonBrand_Conversion_Tier1_AxE",
     "status": "ENABLED",
     "channel": "SEARCH",
     "daily_budget": 40.0,
-    "cost_per_conv": 43.93
+    "cost_per_conv": 43.16
    },
    {
-    "cost": 766.93,
+    "cost": 752.08,
     "conversions": 14.0,
     "clicks": 104,
-    "impressions": 2683,
+    "impressions": 2728,
     "name": "Google Ads_Paid Search_Estate Planning_English_NonBrand_Conversion_Tier1_AxE",
     "status": "ENABLED",
     "channel": "SEARCH",
     "daily_budget": 25.0,
-    "cost_per_conv": 54.78
+    "cost_per_conv": 53.72
    }
   ],
   "other_campaigns_30d": [
    {
-    "cost": 355.81,
+    "cost": 355.6,
     "conversions": 0.0,
     "clicks": 6,
-    "impressions": 104720,
+    "impressions": 103910,
     "name": "CIL | YouTube Views | California | Long videos",
     "status": "ENABLED",
     "channel": "VIDEO",
@@ -1930,10 +1942,10 @@
     "cost_per_conv": null
    },
    {
-    "cost": 243.14,
+    "cost": 233.87,
     "conversions": 0.0,
     "clicks": 10,
-    "impressions": 32097,
+    "impressions": 30976,
     "name": "CIL | YouTube Views | California | Short videos",
     "status": "ENABLED",
     "channel": "VIDEO",
@@ -1941,10 +1953,10 @@
     "cost_per_conv": null
    },
    {
-    "cost": 111.65,
+    "cost": 121.24,
     "conversions": 0.0,
     "clicks": 4,
-    "impressions": 32413,
+    "impressions": 36141,
     "name": "CAR | YouTube Views | California | Latest long videos",
     "status": "ENABLED",
     "channel": "VIDEO",
@@ -1952,10 +1964,10 @@
     "cost_per_conv": null
    },
    {
-    "cost": 49.3,
+    "cost": 65.77,
     "conversions": 0.0,
-    "clicks": 3,
-    "impressions": 8248,
+    "clicks": 4,
+    "impressions": 10149,
     "name": "CSL | Safe Passage | YouTube Views | California | Awareness",
     "status": "ENABLED",
     "channel": "VIDEO",
@@ -1965,32 +1977,25 @@
   ]
  },
  "gsc": {
-  "clicks": 269,
-  "impressions": 23555,
-  "ctr": 0.01142008066227977,
+  "clicks": 271,
+  "impressions": 23792,
+  "ctr": 0.011390383322125084,
   "avg_position": 16.8,
-  "start_date": "2026-11-26",
-  "end_date": "2026-12-23",
+  "start_date": "2026-11-27",
+  "end_date": "2026-12-24",
   "days": 28,
-  "window": "2026-11-26 to 2026-12-23",
+  "window": "2026-11-27 to 2026-12-24",
   "data_state": "final",
   "reporting_lag_days": 3,
   "previous": {
-   "clicks": 272,
-   "impressions": 16819,
-   "ctr": 0.016172186217967774,
-   "avg_position": 11.2,
-   "start_date": "2026-10-29",
-   "end_date": "2026-11-25"
+   "clicks": 260,
+   "impressions": 16666,
+   "ctr": 0.015600624024960999,
+   "avg_position": 11.5,
+   "start_date": "2026-10-30",
+   "end_date": "2026-11-26"
   },
   "daily": [
-   {
-    "date": "2026-11-26",
-    "clicks": 2,
-    "impressions": 457,
-    "ctr": 0.00437636761487965,
-    "position": 19.4
-   },
    {
     "date": "2026-11-27",
     "clicks": 2,
@@ -2179,10 +2184,17 @@
     "impressions": 870,
     "ctr": 0.004597701149425287,
     "position": 13.9
+   },
+   {
+    "date": "2026-12-24",
+    "clicks": 4,
+    "impressions": 694,
+    "ctr": 0.005763688760806916,
+    "position": 17.6
    }
   ],
   "named_clicks": 84,
-  "named_share_of_clicks": 0.3123,
+  "named_share_of_clicks": 0.31,
   "brand_clicks": 76,
   "nonbrand_clicks": 8,
   "nonbrand_share": 0.0952,
@@ -2190,9 +2202,9 @@
   "top_queries": [
    {
     "query": "corcoran smith law",
-    "clicks": 51,
+    "clicks": 50,
     "impressions": 127,
-    "ctr": 0.4015748031496063,
+    "ctr": 0.3937007874015748,
     "position": 2.4
    },
    {
@@ -2226,16 +2238,23 @@
    {
     "query": "mark smith attorney",
     "clicks": 2,
-    "impressions": 20,
-    "ctr": 0.1,
+    "impressions": 21,
+    "ctr": 0.09523809523809523,
     "position": 4.0
+   },
+   {
+    "query": "seth steward",
+    "clicks": 2,
+    "impressions": 38,
+    "ctr": 0.05263157894736842,
+    "position": 1.3
    },
    {
     "query": "beneficiary rights attorney",
     "clicks": 1,
-    "impressions": 20,
-    "ctr": 0.05,
-    "position": 41.8
+    "impressions": 21,
+    "ctr": 0.047619047619047616,
+    "position": 40.8
    },
    {
     "query": "california step up in basis when spouse dies",
@@ -2247,8 +2266,8 @@
    {
     "query": "california trust appeal inheritance claim",
     "clicks": 1,
-    "impressions": 1293,
-    "ctr": 0.0007733952049497294,
+    "impressions": 1297,
+    "ctr": 0.0007710100231303007,
     "position": 10.3
    },
    {
@@ -2261,9 +2280,9 @@
    {
     "query": "corcoran smith",
     "clicks": 1,
-    "impressions": 11,
-    "ctr": 0.09090909090909091,
-    "position": 3.9
+    "impressions": 12,
+    "ctr": 0.08333333333333333,
+    "position": 3.7
    },
    {
     "query": "law",
@@ -2282,9 +2301,9 @@
    {
     "query": "nicholas jacobs attorney",
     "clicks": 1,
-    "impressions": 5,
-    "ctr": 0.2,
-    "position": 2.6
+    "impressions": 7,
+    "ctr": 0.14285714285714285,
+    "position": 5.4
    },
    {
     "query": "nick jacobs lawyer",
@@ -2299,13 +2318,6 @@
     "impressions": 1,
     "ctr": 1,
     "position": 24
-   },
-   {
-    "query": "seth steward",
-    "clicks": 1,
-    "impressions": 37,
-    "ctr": 0.02702702702702703,
-    "position": 1.3
    },
    {
     "query": "smith corcoran",
@@ -2332,198 +2344,198 @@
   "top_pages": [
    {
     "page": "https://www.corcoransmithlaw.com/",
-    "clicks": 80,
-    "impressions": 1531,
-    "ctr": 0.05225342913128674,
+    "clicks": 79,
+    "impressions": 1595,
+    "ctr": 0.049529780564263326,
     "position": 23.5
    },
    {
     "page": "https://www.corcoransmithlaw.com/?utm_campaign=gmb",
-    "clicks": 34,
-    "impressions": 946,
-    "ctr": 0.035940803382663845,
-    "position": 4.7
+    "clicks": 33,
+    "impressions": 948,
+    "ctr": 0.03481012658227848,
+    "position": 4.6
+   },
+   {
+    "page": "https://www.corcoransmithlaw.com/blog/your-trustee-won-t-provide-a-trust-accounting-here-s-what-california-law-says-you-can-do-about-it/",
+    "clicks": 19,
+    "impressions": 3277,
+    "ctr": 0.005797985962770827,
+    "position": 8.7
    },
    {
     "page": "https://www.corcoransmithlaw.com/about/",
     "clicks": 18,
-    "impressions": 718,
-    "ctr": 0.025069637883008356,
-    "position": 11.1
+    "impressions": 726,
+    "ctr": 0.024793388429752067,
+    "position": 10.8
    },
    {
-    "page": "https://www.corcoransmithlaw.com/blog/your-trustee-won-t-provide-a-trust-accounting-here-s-what-california-law-says-you-can-do-about-it/",
+    "page": "https://www.corcoransmithlaw.com/about/seth-steward/",
     "clicks": 18,
-    "impressions": 3294,
-    "ctr": 0.00546448087431694,
-    "position": 8.8
+    "impressions": 329,
+    "ctr": 0.0547112462006079,
+    "position": 9.1
    },
    {
     "page": "https://www.corcoransmithlaw.com/about/mark-smith/",
     "clicks": 17,
-    "impressions": 957,
-    "ctr": 0.017763845350052248,
+    "impressions": 987,
+    "ctr": 0.017223910840932118,
     "position": 9.0
-   },
-   {
-    "page": "https://www.corcoransmithlaw.com/about/seth-steward/",
-    "clicks": 16,
-    "impressions": 319,
-    "ctr": 0.050156739811912224,
-    "position": 9.3
    },
    {
     "page": "https://www.corcoransmithlaw.com/blog/california-step-up-in-basis-avoiding-costly-capital-gains-taxes/",
     "clicks": 15,
-    "impressions": 1544,
-    "ctr": 0.009715025906735751,
-    "position": 12.9
+    "impressions": 1561,
+    "ctr": 0.009609224855861628,
+    "position": 12.7
    },
    {
     "page": "https://www.corcoransmithlaw.com/disputes/inheritance-disputes/",
     "clicks": 15,
-    "impressions": 4171,
-    "ctr": 0.0035962598897146965,
+    "impressions": 4197,
+    "ctr": 0.0035739814152966403,
     "position": 11.2
    },
    {
     "page": "https://www.corcoransmithlaw.com/about/nicholas-jacobs/",
     "clicks": 14,
-    "impressions": 551,
-    "ctr": 0.025408348457350273,
-    "position": 11.1
+    "impressions": 552,
+    "ctr": 0.025362318840579712,
+    "position": 10.8
    },
    {
     "page": "https://www.corcoransmithlaw.com/blog/transferring-a-business-interest-into-a-trust-an-overview/",
     "clicks": 12,
-    "impressions": 2740,
-    "ctr": 0.004379562043795621,
+    "impressions": 2748,
+    "ctr": 0.004366812227074236,
     "position": 7.2
    },
    {
     "page": "https://www.corcoransmithlaw.com/blog/california-trustee-fiduciary-duties-beneficiary-rights/",
-    "clicks": 9,
-    "impressions": 860,
-    "ctr": 0.010465116279069767,
+    "clicks": 10,
+    "impressions": 896,
+    "ctr": 0.011160714285714286,
     "position": 17.0
    },
    {
     "page": "https://www.corcoransmithlaw.com/contact/",
     "clicks": 9,
-    "impressions": 542,
-    "ctr": 0.016605166051660517,
-    "position": 17.0
+    "impressions": 577,
+    "ctr": 0.01559792027729636,
+    "position": 16.4
    },
    {
     "page": "https://www.corcoransmithlaw.com/disputes/contested-probate/",
     "clicks": 5,
-    "impressions": 588,
-    "ctr": 0.008503401360544218,
-    "position": 14.9
+    "impressions": 612,
+    "ctr": 0.008169934640522876,
+    "position": 15.1
    },
    {
     "page": "https://www.corcoransmithlaw.com/business/general-counsel-subscriptions/",
     "clicks": 3,
-    "impressions": 304,
-    "ctr": 0.009868421052631578,
-    "position": 22.4
+    "impressions": 313,
+    "ctr": 0.009584664536741214,
+    "position": 23.0
    },
    {
     "page": "https://www.corcoransmithlaw.com/results/",
     "clicks": 3,
-    "impressions": 192,
-    "ctr": 0.015625,
-    "position": 14.4
+    "impressions": 214,
+    "ctr": 0.014018691588785047,
+    "position": 13.1
    },
    {
     "page": "https://www.corcoransmithlaw.com/services/real-estate/",
     "clicks": 2,
-    "impressions": 843,
-    "ctr": 0.002372479240806643,
-    "position": 31.8
+    "impressions": 859,
+    "ctr": 0.002328288707799767,
+    "position": 31.1
    },
    {
     "page": "https://www.corcoransmithlaw.com/blog/",
     "clicks": 1,
-    "impressions": 364,
-    "ctr": 0.0027472527472527475,
-    "position": 10.2
+    "impressions": 386,
+    "ctr": 0.0025906735751295338,
+    "position": 10.1
    },
    {
     "page": "https://www.corcoransmithlaw.com/contact",
     "clicks": 1,
-    "impressions": 95,
-    "ctr": 0.010526315789473684,
+    "impressions": 98,
+    "ctr": 0.01020408163265306,
     "position": 1.7
    },
    {
     "page": "https://www.corcoransmithlaw.com/disputes/civil-litigation/",
     "clicks": 1,
-    "impressions": 104,
-    "ctr": 0.009615384615384616,
-    "position": 30.4
+    "impressions": 106,
+    "ctr": 0.009433962264150943,
+    "position": 30.8
    },
    {
     "page": "https://www.corcoransmithlaw.com/disputes/trust-estate-litigation/",
     "clicks": 1,
-    "impressions": 423,
-    "ctr": 0.002364066193853428,
-    "position": 26.9
+    "impressions": 442,
+    "ctr": 0.0022624434389140274,
+    "position": 26.8
    }
   ],
   "devices": [
    {
     "device": "MOBILE",
-    "clicks": 155,
-    "impressions": 10242,
-    "ctr": 0.015133762936926382,
-    "position": 15.1
+    "clicks": 156,
+    "impressions": 10239,
+    "ctr": 0.015235862877234104,
+    "position": 15.0
    },
    {
     "device": "DESKTOP",
     "clicks": 113,
-    "impressions": 12939,
-    "ctr": 0.008733286961898137,
+    "impressions": 13173,
+    "ctr": 0.008578152281181204,
     "position": 18.2
    },
    {
     "device": "TABLET",
-    "clicks": 1,
-    "impressions": 374,
-    "ctr": 0.00267379679144385,
-    "position": 14.0
+    "clicks": 2,
+    "impressions": 380,
+    "ctr": 0.005263157894736842,
+    "position": 13.9
    }
   ]
  },
  "ga4": {
-  "start_date": "2026-11-28",
-  "end_date": "2026-12-25",
+  "start_date": "2026-11-29",
+  "end_date": "2026-12-26",
   "days": 28,
-  "window": "2026-11-28 to 2026-12-25",
+  "window": "2026-11-29 to 2026-12-26",
   "channels": [
    {
     "channel": "Direct",
-    "sessions": 425,
+    "sessions": 452,
     "key_events": 15.0,
     "conversions": 15.0
    },
    {
     "channel": "Organic Search",
-    "sessions": 185,
-    "key_events": 59.0,
-    "conversions": 59.0
+    "sessions": 199,
+    "key_events": 64.0,
+    "conversions": 64.0
    },
    {
     "channel": "Paid Search",
-    "sessions": 182,
-    "key_events": 105.0,
-    "conversions": 105.0
+    "sessions": 189,
+    "key_events": 110.0,
+    "conversions": 110.0
    },
    {
     "channel": "Paid Social",
-    "sessions": 137,
-    "key_events": 128.0,
-    "conversions": 128.0
+    "sessions": 141,
+    "key_events": 124.0,
+    "conversions": 124.0
    },
    {
     "channel": "Paid Other",
@@ -2534,8 +2546,8 @@
    {
     "channel": "Unassigned",
     "sessions": 43,
-    "key_events": 91.0,
-    "conversions": 91.0
+    "key_events": 90.0,
+    "conversions": 90.0
    },
    {
     "channel": "AI Assistant",
@@ -2545,7 +2557,7 @@
    },
    {
     "channel": "Organic Video",
-    "sessions": 25,
+    "sessions": 28,
     "key_events": 4.0,
     "conversions": 4.0
    },
@@ -2557,13 +2569,13 @@
    },
    {
     "channel": "Referral",
-    "sessions": 14,
+    "sessions": 16,
     "key_events": 0.0,
     "conversions": 0.0
    },
    {
     "channel": "Paid Video",
-    "sessions": 2,
+    "sessions": 3,
     "key_events": 0.0,
     "conversions": 0.0
    },
@@ -2574,27 +2586,21 @@
     "conversions": 0.0
    }
   ],
-  "sessions_total": 1101,
-  "users_total": 997,
-  "page_views": 1571,
-  "engaged_sessions": 495,
-  "key_events_total": 446.0,
+  "sessions_total": 1159,
+  "users_total": 1036,
+  "page_views": 1665,
+  "engaged_sessions": 518,
+  "key_events_total": 451.0,
   "previous": {
-   "sessions": 98.0,
-   "totalUsers": 158.0,
+   "sessions": 101.0,
+   "totalUsers": 161.0,
    "screenPageViews": 0.0,
-   "engagedSessions": 89.0,
-   "keyEvents": 171.0,
-   "start_date": "2026-10-31",
-   "end_date": "2026-11-27"
+   "engagedSessions": 93.0,
+   "keyEvents": 175.0,
+   "start_date": "2026-11-01",
+   "end_date": "2026-11-28"
   },
   "daily": [
-   {
-    "date": "2026-11-28",
-    "sessions": 6,
-    "page_views": 0,
-    "key_events": 11.0
-   },
    {
     "date": "2026-11-29",
     "sessions": 3,
@@ -2750,27 +2756,33 @@
     "sessions": 58,
     "page_views": 68,
     "key_events": 11.0
+   },
+   {
+    "date": "2026-12-26",
+    "sessions": 64,
+    "page_views": 94,
+    "key_events": 16.0
    }
   ],
   "top_landing_pages": [
    {
     "page": "/",
-    "sessions": 313,
-    "key_events": 27.0
+    "sessions": 333,
+    "key_events": 28.0
    },
    {
     "page": "(not set)",
-    "sessions": 100,
-    "key_events": 142.0
+    "sessions": 94,
+    "key_events": 131.0
    },
    {
     "page": "/contact/",
-    "sessions": 51,
+    "sessions": 55,
     "key_events": 7.0
    },
    {
     "page": "/about/",
-    "sessions": 33,
+    "sessions": 38,
     "key_events": 6.0
    },
    {
@@ -2780,31 +2792,36 @@
    },
    {
     "page": "/disputes/inheritance-disputes/",
-    "sessions": 24,
+    "sessions": 25,
     "key_events": 13.0
    },
    {
     "page": "/about/mark-smith/",
-    "sessions": 22,
+    "sessions": 23,
     "key_events": 4.0
    },
    {
     "page": "/about/seth-steward/",
-    "sessions": 22,
+    "sessions": 23,
     "key_events": 0.0
    },
    {
     "page": "/blog/your-trustee-won-t-provide-a-trust-accounting-here-s-what-california-law-says-you-can-do-about-it/",
-    "sessions": 14,
+    "sessions": 16,
     "key_events": 5.0
    },
    {
     "page": "/blog/california-step-up-in-basis-avoiding-costly-capital-gains-taxes/",
-    "sessions": 13,
+    "sessions": 14,
     "key_events": 0.0
    },
    {
     "page": "/blog/california-trustee-fiduciary-duties-beneficiary-rights/",
+    "sessions": 13,
+    "key_events": 0.0
+   },
+   {
+    "page": "/lp/estate-litigation/",
     "sessions": 13,
     "key_events": 0.0
    },
@@ -2814,19 +2831,24 @@
     "key_events": 4.0
    },
    {
-    "page": "/lp/estate-litigation/",
+    "page": "/disputes/civil-litigation/",
     "sessions": 9,
-    "key_events": 0.0
+    "key_events": 5.0
    },
    {
-    "page": "/disputes/civil-litigation/",
+    "page": "/about/nicholas-jacobs/",
     "sessions": 8,
     "key_events": 0.0
    },
    {
-    "page": "/about/nicholas-jacobs/",
+    "page": "/flat-fee-assessments/",
     "sessions": 7,
-    "key_events": 0.0
+    "key_events": 5.0
+   },
+   {
+    "page": "/services/real-estate/",
+    "sessions": 7,
+    "key_events": 10.0
    },
    {
     "page": "/blog/transferring-a-business-interest-into-a-trust-an-overview/",
@@ -2839,72 +2861,63 @@
     "key_events": 3.0
    },
    {
-    "page": "/flat-fee-assessments/",
-    "sessions": 6,
-    "key_events": 5.0
-   },
-   {
-    "page": "/services/real-estate/",
-    "sessions": 6,
-    "key_events": 10.0
-   },
-   {
     "page": "/blog/",
     "sessions": 5,
     "key_events": 0.0
    }
   ],
-  "page_views_per_session": 1.43,
+  "page_views_per_session": 1.44,
   "pageview_tracking_ok": true,
   "measurement_note": "Recorded traffic is incomplete when page_view coverage fails; key events are not unique leads or clients.",
   "events": {
-   "page_view": 1571,
-   "session_start": 1095,
-   "first_visit": 908,
-   "user_engagement": 735,
-   "scroll": 298,
-   "view_search_results": 182,
-   "StartConversation": 140,
-   "ClickToCall": 82,
-   "phone_call": 75,
+   "page_view": 1665,
+   "session_start": 1154,
+   "first_visit": 949,
+   "user_engagement": 783,
+   "scroll": 320,
+   "view_search_results": 191,
+   "StartConversation": 148,
+   "ClickToCall": 74,
+   "WidgetOpen": 74,
+   "phone_call": 74,
    "form": 73,
-   "WidgetOpen": 70,
-   "form_start": 68,
-   "consultation_request": 57,
-   "EmailCaptured": 47,
-   "PhoneCaptured": 38,
-   "ChatCompleted": 32,
-   "WidgetClose": 26,
+   "form_start": 73,
+   "consultation_request": 58,
+   "EmailCaptured": 49,
+   "PhoneCaptured": 40,
+   "ChatCompleted": 34,
+   "WidgetClose": 29,
    "click": 8,
    "CallBackWidgetOpen": 7,
    "ClickToEmail": 7,
    "sms": 3,
    "CallBackRequest": 1,
    "file_download": 1,
+   "form_submit": 1,
    "lead_magnet_claim": 1
   },
-  "form_submit_fires": 0,
-  "conversion_events": 57,
-  "conversion_sessions": 56,
+  "form_submit_fires": 1,
+  "conversion_events": 58,
+  "conversion_sessions": 57,
   "conversion_events_per_session": 1.02,
   "conversion_double_counted": false,
   "conversion_fix_date": "2026-08-25",
   "conversion_since_fix": {
-   "events": 231,
-   "sessions": 224,
+   "events": 233,
+   "sessions": 226,
    "per_session": 1.03
   },
   "conversion_ratio_verified": true
  },
  "lawmatics": {
-  "prospects_total": 3624,
+  "prospects_total": 3616,
   "prospects_sampled": 1000,
-  "leads_last_30d": 386,
-  "leads_prev_30d": 349,
+  "leads_last_30d": 385,
+  "leads_prev_30d": 341,
   "statuses": {
-   "pnc": 336,
+   "pnc": 338,
    "hired": 43,
-   "lost": 621
+   "lost": 619
   },
   "hired": 43,
   "lead_to_client_measured": 0.043,
@@ -2934,22 +2947,22 @@
    "address": 77,
    "utm_placement": 0,
    "utm_source": 82,
-   "comment": 125,
+   "comment": 126,
    "gclid": 36,
-   "fbc": 14,
+   "fbc": 15,
    "utm_term": 12,
    "utm_medium": 50,
    "utm_campaign": 24,
    "msclkid": 0,
-   "fbp": 127,
+   "fbp": 129,
    "wbraid": 0,
    "fbclid": 12,
    "gbraid": 23,
-   "user_agent": 138,
-   "ip_address": 138,
-   "practice_area": 334,
-   "estate_value": 53,
-   "calltrk_session_id": 132
+   "user_agent": 140,
+   "ip_address": 140,
+   "practice_area": 336,
+   "estate_value": 54,
+   "calltrk_session_id": 133
   },
   "dead_fields": [
    "msclkid",
@@ -2958,20 +2971,20 @@
   ],
   "pending_fields": {},
   "probate": {
-   "leads_admin": 71,
-   "leads_contest": 99,
-   "estate_value_captured": 53,
-   "estate_value_coverage": 0.053,
+   "leads_admin": 72,
+   "leads_contest": 100,
+   "estate_value_captured": 54,
+   "estate_value_coverage": 0.054,
    "estate_median": 15000.0,
    "statutory_fee_median": 600,
-   "statutory_fee_mean": 648,
-   "pipeline_fee_total": 34320,
+   "statutory_fee_mean": 647,
+   "pipeline_fee_total": 34920,
    "retain_count": 0,
-   "refer_count": 53,
+   "refer_count": 54,
    "retain_fee_total": 0,
    "retain_fee_mean": null,
-   "refer_fee_mean": 648,
-   "referral_value_at_25pct": 8580
+   "refer_fee_mean": 647,
+   "referral_value_at_25pct": 8730
   }
  },
  "callrail": {
@@ -2991,21 +3004,21 @@
     "forms": 18
    },
    "last_30": {
-    "start_date": "2026-11-26",
-    "end_date": "2026-12-25",
+    "start_date": "2026-11-27",
+    "end_date": "2026-12-26",
     "calls": 76,
     "answered": 64,
-    "forms": 74
+    "forms": 76
    },
    "month": {
     "start_date": "2026-12-01",
-    "end_date": "2026-12-25",
+    "end_date": "2026-12-26",
     "calls": 70,
     "answered": 59,
-    "forms": 61
+    "forms": 63
    }
   },
-  "leads_ytd": 1224,
+  "leads_ytd": 1226,
   "leads_by_month": {
    "2026-01": {
     "calls": 34,
@@ -3063,18 +3076,18 @@
     "leads": 144
    },
    "2026-12": {
-    "calls": 70,
-    "forms": 64,
-    "leads": 134
+    "calls": 71,
+    "forms": 65,
+    "leads": 136
    }
   },
   "window_days": 30,
-  "calls": 76,
-  "forms": 76,
-  "leads_total": 152,
-  "answer_rate": 0.8421,
-  "first_time_caller_rate": 0.8289,
-  "gclid_coverage": 0.2632,
+  "calls": 77,
+  "forms": 77,
+  "leads_total": 154,
+  "answer_rate": 0.8442,
+  "first_time_caller_rate": 0.8312,
+  "gclid_coverage": 0.2727,
   "by_campaign": {
    "(unattributed)": {
     "calls": 55,
@@ -3082,14 +3095,14 @@
     "leads": 100
    },
    "Google Ads_Paid Search_Will Litigation_English_NonBrand_Conversion_Tier1_AxE": {
-    "calls": 12,
+    "calls": 13,
     "forms": 6,
-    "leads": 18
+    "leads": 19
    },
    "CSL | Inheritance Disputes | Leads | CA": {
     "calls": 1,
-    "forms": 11,
-    "leads": 12
+    "forms": 12,
+    "leads": 13
    },
    "Google Ads_Paid Search_Inheritance Disputes_English_NonBrand_Conversion_Tier1_AxE": {
     "calls": 5,
@@ -3119,7 +3132,7 @@
   },
   "by_source": {
    "Google My Business": 39,
-   "Website pool": 20,
+   "Website pool": 21,
    "ChatGPT Ads, website": 9,
    "Meta Ads, website": 4,
    "Meta Ads, call button": 3,
@@ -3130,52 +3143,53 @@
    "inheritance lawyers near me": 3,
    "estate planning lawyer california": 2,
    "Inheritance Disputes": 2,
+   "trust dispute attorney": 1,
    "Probate Litigation Attorney": 1,
    "trust attorney san francisco": 1
   }
  },
  "smith": {
   "window_days": 35,
-  "calls": 441,
-  "calls_per_day": 12.6,
-  "inbound": 426,
-  "outbound": 15,
+  "calls": 435,
+  "calls_per_day": 12.4,
+  "inbound": 421,
+  "outbound": 14,
   "by_month": {
-   "2026-11": 98,
-   "2026-12": 343
+   "2026-11": 89,
+   "2026-12": 346
   },
   "caller_type": {
-   "New Lead": 282,
-   "Repeat Caller": 71,
+   "New Lead": 277,
+   "Repeat Caller": 70,
    "Existing Client": 42,
    "Attorney Or Court Staff": 5
   },
-  "new_lead_share": 0.6395,
+  "new_lead_share": 0.6368,
   "priority": {
-   "Normal": 373,
-   "Urgent": 26,
+   "Normal": 368,
+   "Urgent": 25,
    "Low": 1
   },
-  "urgent": 26,
-  "classification_coverage": 0.907,
+  "urgent": 25,
+  "classification_coverage": 0.9057,
   "referral_source": {
    "Google": 117,
-   "Online, unspecified": 79,
+   "Online, unspecified": 77,
    "AI assistant": 21,
    "Unknown": 19,
    "Facebook / social": 12,
    "Referral": 11,
    "Repeat caller": 1
   },
-  "source_coverage": 0.5896,
+  "source_coverage": 0.5931,
   "source_named_channel": 162,
   "source_google": 117,
-  "source_online_unspecified": 79,
+  "source_online_unspecified": 77,
   "source_ai": 21,
   "source_referral": 11,
-  "source_google_share": 0.45,
+  "source_google_share": 0.4535,
   "snapshot_captured_at": "2026-11-23T13:17:21-08:00",
-  "snapshot_age_days": 33,
+  "snapshot_age_days": 34,
   "snapshot_fields": [
    "provider_results"
   ],
@@ -3197,79 +3211,79 @@
    "prior_week": {
     "start_date": "2026-12-07",
     "end_date": "2026-12-13",
-    "leads": 109,
+    "leads": 106,
     "called": 25,
     "called_within_24h": 13
    },
    "week": {
     "start_date": "2026-12-14",
     "end_date": "2026-12-20",
-    "leads": 83,
-    "called": 17,
+    "leads": 81,
+    "called": 16,
     "called_within_24h": 14
    },
    "last_30": {
-    "start_date": "2026-11-26",
-    "end_date": "2026-12-25",
-    "leads": 378,
-    "called": 77,
+    "start_date": "2026-11-27",
+    "end_date": "2026-12-26",
+    "leads": 377,
+    "called": 76,
     "called_within_24h": 45
    },
    "month": {
     "start_date": "2026-12-01",
-    "end_date": "2026-12-25",
+    "end_date": "2026-12-26",
     "leads": 326,
-    "called": 67,
+    "called": 66,
     "called_within_24h": 43
    }
   },
   "window_days": 30,
-  "start_date": "2026-11-26",
-  "end_date": "2026-12-26",
+  "start_date": "2026-11-27",
+  "end_date": "2026-12-27",
   "current_day_partial": true,
-  "records": 386,
-  "lsa_duplicates": 1,
+  "records": 385,
+  "lsa_duplicates": 2,
   "test_records": 4,
-  "leads": 381,
-  "leads_per_day": 12.7,
-  "called": 77,
-  "call_coverage": 0.2021,
+  "leads": 379,
+  "leads_per_day": 12.6,
+  "called": 76,
+  "call_coverage": 0.2005,
   "called_within_24h": 45,
-  "called_within_72h": 61,
-  "never_called": 304,
-  "never_called_share": 0.7979,
+  "called_within_72h": 60,
+  "never_called": 303,
+  "never_called_share": 0.7995,
   "median_hours_to_call": 21.8,
   "callers": {
-   "Richard Dixon": 162,
+   "Richard Dixon": 160,
    "Seth Steward": 77,
    "Nick Jacobs": 76,
    "Joy Erawan": 32,
    "Mark Smith": 11,
    "Julie Griffin-Smith": 8
   },
-  "outbound_calls": 366,
+  "outbound_calls": 364,
   "outbound_calls_window_days": 35,
   "call_coverage_note": "Recorded outbound Dialpad calls after lead creation only; excludes inbound conversations, email and SMS. Current leads have unequal follow-up time.",
   "outcomes": {
-   "(no stage)": 86,
-   "Not Scheduled - Closed Lost": 83,
-   "Lead Disqualified": 56,
-   "Rapid Intake Form Sent - Needs Phone Call": 30,
+   "(no stage)": 81,
+   "Not Scheduled - Closed Lost": 79,
+   "Lead Disqualified": 57,
+   "Rapid Intake Form Sent - Needs Phone Call": 37,
    "Held - Closed Lost": 29,
    "Replied - Staff Follow-Up": 26,
-   "Scheduled - No Show": 13,
+   "Scheduled - No Show": 14,
    "Held - Referred Out": 9,
    "Signed & Paid-Engagement Agmt & Initial Invoice": 8,
-   "Held - Low Value Follow Up": 8,
+   "Held - Low Value Follow Up": 7,
    "Held - Client Rejected": 5,
    "Scheduled - Client Canceled": 5,
    "Deferred - Follow-Up Date Set": 5,
    "Scheduled-Firm Canceled": 4,
-   "Voided Docusign": 4,
    "Held - Pending Engagement": 3,
-   "Held - High Value Follow Up": 3,
+   "Did Not Retain Firm": 3,
+   "Voided Docusign": 3,
    "Rapid Intake Form Submitted": 2,
-   "Did Not Retain Firm": 2
+   "Held - High Value Follow Up": 2
   },
   "signed": 8,
   "pending_engagement": 3,
@@ -3280,7 +3294,7 @@
   "basis": "Cash",
   "period_ytd": "2026-01-01 to 2026-08-25",
   "captured_at": "2026-08-25",
-  "days_since_capture": 123,
+  "days_since_capture": 124,
   "revenue_ytd": 579858.5,
   "expenses_ytd": 325700.09,
   "net_income_ytd": 242876.59,
@@ -3290,32 +3304,25 @@
   "unclassified_income_and_expense": 36046.99
  },
  "gsc_cil": {
-  "clicks": 356,
-  "impressions": 40043,
-  "ctr": 0.008890442774017931,
-  "avg_position": 32.2,
-  "start_date": "2026-11-26",
-  "end_date": "2026-12-23",
+  "clicks": 355,
+  "impressions": 40640,
+  "ctr": 0.008735236220472441,
+  "avg_position": 31.9,
+  "start_date": "2026-11-27",
+  "end_date": "2026-12-24",
   "days": 28,
-  "window": "2026-11-26 to 2026-12-23",
+  "window": "2026-11-27 to 2026-12-24",
   "data_state": "final",
   "reporting_lag_days": 3,
   "previous": {
-   "clicks": 221,
-   "impressions": 20872,
-   "ctr": 0.010588348026063626,
-   "avg_position": 22.0,
-   "start_date": "2026-10-29",
-   "end_date": "2026-11-25"
+   "clicks": 223,
+   "impressions": 20980,
+   "ctr": 0.010629170638703528,
+   "avg_position": 22.8,
+   "start_date": "2026-10-30",
+   "end_date": "2026-11-26"
   },
   "daily": [
-   {
-    "date": "2026-11-26",
-    "clicks": 5,
-    "impressions": 961,
-    "ctr": 0.005202913631633715,
-    "position": 35.0
-   },
    {
     "date": "2026-11-27",
     "clicks": 4,
@@ -3504,36 +3511,36 @@
     "impressions": 1382,
     "ctr": 0.005065123010130246,
     "position": 18.8
+   },
+   {
+    "date": "2026-12-24",
+    "clicks": 4,
+    "impressions": 1558,
+    "ctr": 0.0025673940949935813,
+    "position": 28.1
    }
   ]
  },
  "gsc_ell": {
-  "clicks": 21,
-  "impressions": 16694,
-  "ctr": 0.0012579369833473103,
-  "avg_position": 70.5,
-  "start_date": "2026-11-26",
-  "end_date": "2026-12-23",
+  "clicks": 22,
+  "impressions": 17630,
+  "ctr": 0.0012478729438457174,
+  "avg_position": 70.9,
+  "start_date": "2026-11-27",
+  "end_date": "2026-12-24",
   "days": 28,
-  "window": "2026-11-26 to 2026-12-23",
+  "window": "2026-11-27 to 2026-12-24",
   "data_state": "final",
   "reporting_lag_days": 3,
   "previous": {
    "clicks": 8,
-   "impressions": 2390,
-   "ctr": 0.0033472803347280333,
-   "avg_position": 62.4,
-   "start_date": "2026-10-29",
-   "end_date": "2026-11-25"
+   "impressions": 2654,
+   "ctr": 0.003014318010550113,
+   "avg_position": 63.4,
+   "start_date": "2026-10-30",
+   "end_date": "2026-11-26"
   },
   "daily": [
-   {
-    "date": "2026-11-26",
-    "clicks": 0,
-    "impressions": 325,
-    "ctr": 0,
-    "position": 70.1
-   },
    {
     "date": "2026-11-27",
     "clicks": 1,
@@ -3722,65 +3729,65 @@
     "impressions": 1249,
     "ctr": 0.0008006405124099279,
     "position": 73.0
+   },
+   {
+    "date": "2026-12-24",
+    "clicks": 1,
+    "impressions": 1261,
+    "ctr": 0.0007930214115781126,
+    "position": 76.4
    }
   ]
  },
  "consultations": {
-  "start_date": "2026-11-26",
-  "end_date": "2026-12-25",
-  "upcoming_start_date": "2026-12-26",
-  "upcoming_end_date": "2027-01-01",
-  "scheduled": 212,
+  "start_date": "2026-11-27",
+  "end_date": "2026-12-26",
+  "upcoming_start_date": "2026-12-27",
+  "upcoming_end_date": "2027-01-02",
+  "scheduled": 213,
   "canceled": 19,
   "unlinked": 0,
-  "today_uncanceled": 1,
-  "next_7_days_uncanceled": 7
+  "today_uncanceled": 2,
+  "next_7_days_uncanceled": 9
  },
  "meta_ads": {
   "currency": "USD",
-  "start_date": "2026-11-26",
-  "end_date": "2026-12-25",
-  "spend": 768.76,
-  "impressions": 11799,
-  "link_clicks": 260,
+  "start_date": "2026-11-27",
+  "end_date": "2026-12-26",
+  "spend": 748.61,
+  "impressions": 11694,
+  "link_clicks": 263,
   "leads": 12.0,
-  "cost_per_lead": 64.06,
+  "cost_per_lead": 62.38,
   "previous": {
-   "spend": 762.06,
-   "impressions": 18729,
-   "link_clicks": 956,
+   "spend": 760.24,
+   "impressions": 17274,
+   "link_clicks": 786,
    "leads": 10.0,
-   "cost_per_lead": 76.21
+   "cost_per_lead": 76.02
   },
   "accounts": [
    {
     "label": "Lead ads",
-    "start_date": "2026-11-26",
-    "end_date": "2026-12-25",
-    "spend": 768.76,
-    "impressions": 11799,
-    "link_clicks": 260,
+    "start_date": "2026-11-27",
+    "end_date": "2026-12-26",
+    "spend": 748.61,
+    "impressions": 11694,
+    "link_clicks": 263,
     "leads": 12.0,
-    "cost_per_lead": 64.06,
+    "cost_per_lead": 62.38,
     "previous": {
-     "start_date": "2026-10-27",
-     "end_date": "2026-11-25",
-     "spend": 585.56,
-     "impressions": 10056,
-     "link_clicks": 222,
+     "start_date": "2026-10-28",
+     "end_date": "2026-11-26",
+     "spend": 614.32,
+     "impressions": 10463,
+     "link_clicks": 228,
      "leads": 10.0,
-     "cost_per_lead": 58.56
+     "cost_per_lead": 61.43
     },
     "currency": "USD",
     "account_time_zone": "America/Los_Angeles",
     "daily": [
-     {
-      "date": "2026-11-26",
-      "spend": 28.76,
-      "impressions": 407,
-      "link_clicks": 6,
-      "leads": 0.0
-     },
      {
       "date": "2026-11-27",
       "spend": 29.96,
@@ -3979,28 +3986,35 @@
      },
      {
       "date": "2026-12-25",
-      "spend": 14.24,
-      "impressions": 388,
+      "spend": 14.25,
+      "impressions": 389,
       "link_clicks": 6,
+      "leads": 0.0
+     },
+     {
+      "date": "2026-12-26",
+      "spend": 8.6,
+      "impressions": 301,
+      "link_clicks": 9,
       "leads": 0.0
      }
     ]
    },
    {
     "label": "Instagram and boosted posts",
-    "start_date": "2026-11-26",
-    "end_date": "2026-12-25",
+    "start_date": "2026-11-27",
+    "end_date": "2026-12-26",
     "spend": 0.0,
     "impressions": 0,
     "link_clicks": 0,
     "leads": 0.0,
     "cost_per_lead": null,
     "previous": {
-     "start_date": "2026-10-27",
-     "end_date": "2026-11-25",
-     "spend": 176.5,
-     "impressions": 8673,
-     "link_clicks": 734,
+     "start_date": "2026-10-28",
+     "end_date": "2026-11-26",
+     "spend": 145.92,
+     "impressions": 6811,
+     "link_clicks": 558,
      "leads": 0.0,
      "cost_per_lead": null
     },
@@ -4011,7 +4025,7 @@
   ]
  },
  "monthly_consultations": {
-  "as_of": "2026-12-26",
+  "as_of": "2026-12-27",
   "conversion_days": 30,
   "extended_conversion_days": 90,
   "periods": {
@@ -4042,13 +4056,13 @@
     "kept_and_paid_90d": 1
    },
    "last_30": {
-    "start_date": "2026-11-26",
-    "end_date": "2026-12-25",
-    "booked": 212,
+    "start_date": "2026-11-27",
+    "end_date": "2026-12-26",
+    "booked": 213,
     "kept": 126,
     "canceled": 19,
     "no_show": 2,
-    "unconfirmed": 65,
+    "unconfirmed": 66,
     "paid": 7,
     "kept_and_paid": 7,
     "paid_90d": 7,
@@ -4056,12 +4070,12 @@
    },
    "month": {
     "start_date": "2026-12-01",
-    "end_date": "2026-12-25",
-    "booked": 196,
+    "end_date": "2026-12-26",
+    "booked": 197,
     "kept": 115,
     "canceled": 17,
     "no_show": 1,
-    "unconfirmed": 63,
+    "unconfirmed": 64,
     "paid": 5,
     "kept_and_paid": 5,
     "paid_90d": 5,
@@ -4136,12 +4150,12 @@
    },
    {
     "month": "2026-12",
-    "booked": 203,
+    "booked": 206,
     "canceled": 17,
     "kept": 115,
     "no_show": 1,
-    "unconfirmed": 64,
-    "upcoming": 6,
+    "unconfirmed": 66,
+    "upcoming": 7,
     "paid": 5,
     "kept_and_paid": 5,
     "paid_90d": 5,
@@ -4163,64 +4177,64 @@
   ]
  },
  "smith_linkage": {
-  "calls": 371,
-  "booked": 150,
-  "message_only": 205,
+  "calls": 370,
+  "booked": 149,
+  "message_only": 204,
   "declined": 16,
-  "unclassified": 0,
-  "linked": 165,
-  "screened": 164,
+  "unclassified": 1,
+  "linked": 164,
+  "screened": 163,
   "price_objection": 17,
   "free_service": 7,
-  "transcript_fetched": 357,
+  "transcript_fetched": 355,
   "recorded": 0,
   "calendar_matched": 98,
-  "intake_matched": 67,
+  "intake_matched": 66,
   "ambiguous": 0,
   "unmatched": 206,
-  "start_date": "2026-11-27",
-  "end_date": "2026-12-26",
-  "last_activity": "2026-12-26"
+  "start_date": "2026-11-28",
+  "end_date": "2026-12-27",
+  "last_activity": "2026-12-27"
  },
  "derived": {
   "lead_to_client_rate": 0.043,
   "lead_to_client_source": "measured (Lawmatics hired/total)",
   "target_roas": 5.0,
   "ltv_per_matter": 2367.88,
-  "lead_to_paying_client_rate": 0.0389,
-  "lead_to_matter_rate": 0.044,
-  "paying_share_of_new_matters": 0.8824,
-  "conversion_window_note": "386 leads, 17 matters opened, 15 collected (30 days; recent matters may still convert)",
+  "lead_to_paying_client_rate": 0.0364,
+  "lead_to_matter_rate": 0.0416,
+  "paying_share_of_new_matters": 0.875,
+  "conversion_window_note": "385 leads, 16 matters opened, 14 collected (30 days; recent matters may still convert)",
   "max_cac_for_target": 473.58,
   "breakeven_cost_per_conv": 20.36,
   "campaign_economics": [
    {
     "campaign": "Google Ads_Paid Search_Will Litigation_English_NonBrand_Conversion_Tier1_AxE",
-    "spend": 1178.32,
+    "spend": 1200.64,
     "ads_conversions": 59.0,
-    "ads_cost_per_conv": 19.97,
-    "real_leads": 18,
-    "real_cost_per_lead": 65.46,
+    "ads_cost_per_conv": 20.35,
+    "real_leads": 19,
+    "real_cost_per_lead": 63.19,
     "constraint": "budget",
     "verdict": "expensive leads \u2014 do not add budget"
    },
    {
     "campaign": "Google Ads_Paid Search_Inheritance Disputes_English_NonBrand_Conversion_Tier1_AxE",
-    "spend": 1142.09,
-    "ads_conversions": 26.0,
-    "ads_cost_per_conv": 43.93,
+    "spend": 1165.38,
+    "ads_conversions": 27.0,
+    "ads_cost_per_conv": 43.16,
     "real_leads": 10,
-    "real_cost_per_lead": 114.21,
+    "real_cost_per_lead": 116.54,
     "constraint": "budget",
     "verdict": "expensive leads \u2014 do not add budget"
    },
    {
     "campaign": "Google Ads_Paid Search_Estate Planning_English_NonBrand_Conversion_Tier1_AxE",
-    "spend": 766.93,
+    "spend": 752.08,
     "ads_conversions": 14.0,
-    "ads_cost_per_conv": 54.78,
+    "ads_cost_per_conv": 53.72,
     "real_leads": 4,
-    "real_cost_per_lead": 191.73,
+    "real_cost_per_lead": 188.02,
     "constraint": "budget",
     "verdict": "expensive leads \u2014 do not add budget"
    }
@@ -4235,54 +4249,54 @@
     "current_to": "2026-12"
    },
    "peak_leads_per_month": 146,
-   "current_leads_per_month": 143.2,
-   "change_vs_baseline": 0.0456,
+   "current_leads_per_month": 143.8,
+   "change_vs_baseline": 0.0493,
    "monthly_revenue_at_risk": 0.0,
    "call_share_now": 0.4991,
    "call_share_before": 0.6083
   },
-  "paid_30d": 4526.49,
+  "paid_30d": 4557.24,
   "paid_30d_lsa": 1439.14,
-  "paid_30d_search": 3087.35,
+  "paid_30d_search": 3118.1,
   "paid_blended": {
-   "search_spend_ytd": 39791.08,
+   "search_spend_ytd": 39931.3,
    "lsa_spend_ytd": 31455.1,
-   "total_paid_spend_ytd": 71246.18,
-   "lsa_share_of_spend": 0.4415,
+   "total_paid_spend_ytd": 71386.4,
+   "lsa_share_of_spend": 0.4406,
    "lsa_leads_ytd": 1220,
    "lsa_cost_per_lead": 25.78,
-   "tracked_web_leads_ytd": 1224,
-   "search_cost_per_lead": 32.51,
-   "all_paid_leads_ytd": 2444,
-   "blended_cost_per_lead": 29.15
+   "tracked_web_leads_ytd": 1226,
+   "search_cost_per_lead": 32.57,
+   "all_paid_leads_ytd": 2446,
+   "blended_cost_per_lead": 29.18
   },
-  "current_cost_per_conv": 31.19,
-  "current_cac": 725.35,
-  "current_roas": 3.26,
-  "return_per_1000": 3264.47,
+  "current_cost_per_conv": 31.18,
+  "current_cac": 725.12,
+  "current_roas": 3.27,
+  "return_per_1000": 3265.52,
   "verdict": "below target",
   "return_per_1000_by_day": {
-   "30": 888.92,
-   "60": 1371.4,
-   "90": 1566.95,
-   "180": 2451.94,
-   "365": 3165.23
+   "30": 889.2,
+   "60": 1371.84,
+   "90": 1567.45,
+   "180": 2452.73,
+   "365": 3166.25
   },
   "goal_return_per_1000": 10000.0,
   "goal_roas": 10.0,
-  "gap_to_goal": 6735.53,
+  "gap_to_goal": 6734.48,
   "goal_required_cac": 236.79,
   "goal_route_cost_per_conv": 10.18,
   "goal_route_close_rate": 0.1317,
-  "goal_route_ltv": 7253.49,
-  "goal_progress": 0.3264,
-  "budget_lost_impression_share": 0.4558,
-  "monthly_spend_headroom": 2585.84,
-  "monthly_revenue_forfeited": 8441.4
+  "goal_route_ltv": 7251.16,
+  "goal_progress": 0.3266,
+  "budget_lost_impression_share": 0.4494,
+  "monthly_spend_headroom": 2544.99,
+  "monthly_revenue_forfeited": 8310.73
  },
  "_meta": {
-  "generated_at": "2026-12-26T18:59:48+00:00",
-  "generated_date": "2026-12-26",
+  "generated_at": "2026-12-27T19:00:07+00:00",
+  "generated_date": "2026-12-27",
   "review_windows": {
    "prior_week": [
     "2026-12-07",
@@ -4293,92 +4307,92 @@
     "2026-12-20"
    ],
    "last_30": [
-    "2026-11-26",
-    "2026-12-25"
+    "2026-11-27",
+    "2026-12-26"
    ],
    "month": [
     "2026-12-01",
-    "2026-12-25"
+    "2026-12-26"
    ]
   },
   "sources": {
    "gsc": {
     "status": "ok",
-    "at": "2026-12-26T18:58:18+00:00",
-    "secs": 2.0
+    "at": "2026-12-27T18:59:04+00:00",
+    "secs": 1.7
    },
    "ga4": {
     "status": "ok",
-    "at": "2026-12-26T18:58:21+00:00",
-    "secs": 4.4
+    "at": "2026-12-27T18:59:05+00:00",
+    "secs": 3.0
    },
    "ads": {
     "status": "ok",
-    "at": "2026-12-26T18:58:23+00:00",
-    "secs": 6.5
+    "at": "2026-12-27T18:59:11+00:00",
+    "secs": 9.2
    },
    "callrail": {
     "status": "ok",
-    "at": "2026-12-26T18:58:27+00:00",
-    "secs": 6.5
+    "at": "2026-12-27T18:59:14+00:00",
+    "secs": 8.9
    },
-   "clio": {
+   "lawmatics": {
     "status": "ok",
-    "at": "2026-12-26T18:58:29+00:00",
-    "secs": 12.6
+    "at": "2026-12-27T18:59:17+00:00",
+    "secs": 13.6
    },
    "qbo": {
     "status": "snapshot",
-    "at": "2026-12-26T18:58:29+00:00",
+    "at": "2026-12-27T18:59:17+00:00",
     "secs": 0.0,
     "captured_at": "2026-08-25",
     "period": "2026-01-01 to 2026-08-25"
    },
    "gsc_cil": {
     "status": "ok",
-    "at": "2026-12-26T18:58:30+00:00",
-    "secs": 1.0
+    "at": "2026-12-27T18:59:18+00:00",
+    "secs": 0.9
+   },
+   "clio": {
+    "status": "ok",
+    "at": "2026-12-27T18:59:19+00:00",
+    "secs": 16.9
    },
    "gsc_ell": {
     "status": "ok",
-    "at": "2026-12-26T18:58:31+00:00",
-    "secs": 0.9
-   },
-   "lawmatics": {
-    "status": "ok",
-    "at": "2026-12-26T18:58:40+00:00",
-    "secs": 22.3
+    "at": "2026-12-27T18:59:19+00:00",
+    "secs": 0.8
    },
    "meta_ads": {
     "status": "ok",
-    "at": "2026-12-26T18:58:44+00:00",
-    "secs": 3.9
+    "at": "2026-12-27T18:59:24+00:00",
+    "secs": 5.2
    },
    "consultations": {
     "status": "ok",
-    "at": "2026-12-26T18:59:03+00:00",
-    "secs": 31.9
+    "at": "2026-12-27T18:59:41+00:00",
+    "secs": 22.4
    },
    "intake": {
     "status": "ok",
-    "at": "2026-12-26T18:59:43+00:00",
-    "secs": 75.9
+    "at": "2026-12-27T18:59:59+00:00",
+    "secs": 45.3
    },
    "smith": {
     "status": "ok",
-    "at": "2026-12-26T18:59:43+00:00",
-    "secs": 80.3,
+    "at": "2026-12-27T18:59:59+00:00",
+    "secs": 47.9,
     "snapshot_captured_at": "2026-11-23T13:17:21-08:00"
    },
    "monthly_consultations": {
     "status": "ok",
-    "at": "2026-12-26T18:59:48+00:00",
-    "secs": 4.9
+    "at": "2026-12-27T19:00:07+00:00",
+    "secs": 7.4
    },
    "smith_linkage": {
     "status": "ok",
-    "at": "2026-12-26T18:59:48+00:00",
-    "secs": 0.7
+    "at": "2026-12-27T19:00:07+00:00",
+    "secs": 0.5
    }
   },
   "errors": {},
