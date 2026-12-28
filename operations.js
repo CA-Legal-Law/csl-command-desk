@@ -219,7 +219,7 @@
     const marketing = reports.marketing || {};
     const [active, priorActive] = marketing.active_client_dates || [];
     $('workbook-marketing-coverage').textContent = marketing.spend_through
-      ? `Workbook spend recorded through ${date(marketing.spend_through)}. Later activity appears as the workbook is updated.`
+      ? `The workbook’s coverage note is dated ${date(marketing.spend_through)}. Individual accounts may include later entries. Check Marketing ROI for campaign dates and signed clients by signing month.`
       : 'Spend follows the selected workbook period and recorded entries.';
     table('workbook-spend-sources', ['Marketing source', 'Spend', 'Consults set', 'Consults held', 'Signed clients',
       'Cost / consult set', 'Cost / consult held', 'Cost / signed client',

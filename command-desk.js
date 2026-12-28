@@ -135,7 +135,7 @@
       : 'Workbook · no recorded dates';
     const reported = [
       ['Google Paid Search', adsDates, ads.last_30d?.cost, ads.last_30d?.conversions, 'conversions'],
-      ['Google Local Services', adsDates, sum(lsa.map(row => row.cost)), sum(lsa.map(row => row.conversions)), 'conversions'],
+      ['Google Local Services · connected accounts only', adsDates, sum(lsa.map(row => row.cost)), sum(lsa.map(row => row.conversions)), 'conversions'],
       ['YouTube', adsDates, sum(video.map(row => row.cost)), sum(video.map(row => row.conversions)), 'conversions'],
       ['Meta Ads', sourceWindow(meta, quality(metrics, 'meta_ads')), meta.spend, meta.leads, 'leads'],
       ['ChatGPT Ads', trackedThrough, tracker.chatgpt_spend?.total, tracker.chatgpt_leads?.total, 'tracker leads']

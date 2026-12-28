@@ -1,7 +1,7 @@
 {
   "source": {
     "kind": "google_sheets",
-    "at": "2026-12-28T22:52:42.486404+00:00",
+    "at": "2026-12-28T22:57:37.388918+00:00",
     "status": "current"
   },
   "period": {
@@ -938,7 +938,7 @@
       ],
       [
         "Missed consults without an audit row",
-        12
+        13
       ],
       [
         "Off-calendar consults pending review",
@@ -3317,8 +3317,8 @@
       ]
     },
     "intake": {
-      "prep_upcoming": 11,
-      "prep_past": 698,
+      "prep_upcoming": 10,
+      "prep_past": 699,
       "journey_classified": 1577,
       "journey_booked": 625,
       "referrals_logged": 147,

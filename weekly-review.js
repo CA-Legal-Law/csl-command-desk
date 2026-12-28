@@ -93,7 +93,7 @@
         ['CSL recorded GA4 sessions', total('ga4', 'sessions')],
         ['CSL recorded GA4 page views', total('ga4', 'page_views')],
         ['Google Search · spend / conversions', media('ads', ads?.daily_detail, 'SEARCH', 'conversions')],
-        ['Local Services · spend / conversions', media('ads', local, null, 'conversions')],
+        ['Local Services · connected accounts only · spend / conversions', media('ads', local, null, 'conversions')],
         ['YouTube · spend / conversions', media('ads', ads?.daily_detail, 'VIDEO', 'conversions')],
         ['Meta · spend / reported leads', media('meta_ads', metaDetail, null, 'leads')]
       ]]
@@ -130,6 +130,17 @@
     scroll.setAttribute('aria-label', 'Weekly operating metrics and reporting periods');
     scroll.append(table);
     target.replaceChildren(scroll);
+    const marketing = workbook?.reports?.marketing;
+    const localSpend = marketing?.sources?.find(([name]) => name === 'Google LSA')?.[1];
+    if (Number.isFinite(localSpend) && workbook.period?.start && workbook.period?.end) {
+      const coverage = local ? `Daily Local Services data covers ${localDetails.length} connected ${localDetails.length === 1 ? 'account' : 'accounts'}.`
+        : 'Daily Local Services data is unavailable.';
+      const note = el('p', `${coverage} The workbook reports ${show(localSpend, 'usd2')} across Local Services accounts for ${span(workbook.period.start, workbook.period.end)}. `, 'caption');
+      const link = el('a', 'View spend by account');
+      link.href = document.getElementById('workbook-marketing') ? '#workbook-marketing' : 'operations/#workbook-marketing';
+      note.append(link);
+      target.append(note);
+    }
     section.querySelector('[data-weekly-status]').textContent =
       'Pacific calendar dates for operations. Marketing dates follow each platform. A date under a result indicates a shorter reporting window.';
 
