@@ -2928,14 +2928,14 @@
   "conversion_ratio_verified": true
  },
  "lawmatics": {
-  "prospects_total": 3640,
+  "prospects_total": 3642,
   "prospects_sampled": 1000,
-  "leads_last_30d": 402,
+  "leads_last_30d": 404,
   "leads_prev_30d": 339,
   "statuses": {
-   "pnc": 354,
+   "pnc": 356,
    "hired": 41,
-   "lost": 605
+   "lost": 603
   },
   "hired": 41,
   "lead_to_client_measured": 0.041,
@@ -2962,10 +2962,10 @@
    "rate": 0
   },
   "field_delivery": {
-   "address": 82,
+   "address": 81,
    "utm_placement": 0,
    "utm_source": 86,
-   "comment": 128,
+   "comment": 127,
    "gclid": 38,
    "fbc": 16,
    "utm_term": 13,
@@ -2976,11 +2976,11 @@
    "wbraid": 0,
    "fbclid": 13,
    "gbraid": 24,
-   "user_agent": 142,
-   "ip_address": 142,
-   "practice_area": 334,
+   "user_agent": 141,
+   "ip_address": 141,
+   "practice_area": 332,
    "estate_value": 57,
-   "calltrk_session_id": 134
+   "calltrk_session_id": 133
   },
   "dead_fields": [
    "msclkid",
@@ -2990,7 +2990,7 @@
   "pending_fields": {},
   "probate": {
    "leads_admin": 72,
-   "leads_contest": 102,
+   "leads_contest": 101,
    "estate_value_captured": 57,
    "estate_value_coverage": 0.057,
    "estate_median": 15000.0,
@@ -3168,44 +3168,44 @@
  },
  "smith": {
   "window_days": 35,
-  "calls": 445,
-  "calls_per_day": 12.7,
-  "inbound": 428,
+  "calls": 448,
+  "calls_per_day": 12.8,
+  "inbound": 431,
   "outbound": 17,
   "by_month": {
    "2026-11": 85,
-   "2026-12": 360
+   "2026-12": 363
   },
   "caller_type": {
-   "New Lead": 278,
-   "Repeat Caller": 73,
+   "New Lead": 279,
+   "Repeat Caller": 74,
    "Existing Client": 45,
    "Attorney Or Court Staff": 5
   },
-  "new_lead_share": 0.6247,
+  "new_lead_share": 0.6228,
   "priority": {
-   "Normal": 373,
+   "Normal": 375,
    "Urgent": 27,
    "Low": 1
   },
   "urgent": 27,
-  "classification_coverage": 0.9011,
+  "classification_coverage": 0.8996,
   "referral_source": {
    "Google": 119,
-   "Online, unspecified": 76,
+   "Online, unspecified": 77,
    "AI assistant": 21,
    "Unknown": 19,
    "Facebook / social": 13,
    "Referral": 11,
    "Repeat caller": 1
   },
-  "source_coverage": 0.5843,
+  "source_coverage": 0.5826,
   "source_named_channel": 165,
   "source_google": 119,
-  "source_online_unspecified": 76,
+  "source_online_unspecified": 77,
   "source_ai": 21,
   "source_referral": 11,
-  "source_google_share": 0.4577,
+  "source_google_share": 0.4559,
   "snapshot_captured_at": "2026-11-23T13:17:21-08:00",
   "snapshot_age_days": 35,
   "snapshot_fields": [
@@ -3259,17 +3259,17 @@
   "start_date": "2026-11-28",
   "end_date": "2026-12-28",
   "current_day_partial": true,
-  "records": 402,
+  "records": 404,
   "lsa_duplicates": 2,
   "test_records": 5,
-  "leads": 395,
+  "leads": 397,
   "leads_per_day": 13.2,
   "called": 73,
-  "call_coverage": 0.1848,
+  "call_coverage": 0.1839,
   "called_within_24h": 44,
   "called_within_72h": 57,
-  "never_called": 322,
-  "never_called_share": 0.8152,
+  "never_called": 324,
+  "never_called_share": 0.8161,
   "median_hours_to_call": 20.5,
   "callers": {
    "Richard Dixon": 160,
@@ -3283,11 +3283,11 @@
   "outbound_calls_window_days": 35,
   "call_coverage_note": "Recorded outbound Dialpad calls after lead creation only; excludes inbound conversations, email and SMS. Current leads have unequal follow-up time.",
   "outcomes": {
-   "(no stage)": 82,
+   "(no stage)": 83,
    "Not Scheduled - Closed Lost": 80,
    "Lead Disqualified": 59,
    "Rapid Intake Form Sent - Needs Phone Call": 39,
-   "Replied - Staff Follow-Up": 28,
+   "Replied - Staff Follow-Up": 29,
    "Held - Closed Lost": 28,
    "Scheduled - No Show": 16,
    "Held - Referred Out": 9,
@@ -3766,14 +3766,14 @@
   "canceled": 19,
   "unlinked": 0,
   "today_uncanceled": 9,
-  "next_7_days_uncanceled": 12
+  "next_7_days_uncanceled": 13
  },
  "meta_ads": {
   "currency": "USD",
   "start_date": "2026-11-28",
   "end_date": "2026-12-27",
-  "spend": 754.06,
-  "impressions": 12204,
+  "spend": 754.07,
+  "impressions": 12205,
   "link_clicks": 281,
   "leads": 14.0,
   "cost_per_lead": 53.86,
@@ -3789,8 +3789,8 @@
     "label": "Lead ads",
     "start_date": "2026-11-28",
     "end_date": "2026-12-27",
-    "spend": 754.06,
-    "impressions": 12204,
+    "spend": 754.07,
+    "impressions": 12205,
     "link_clicks": 281,
     "leads": 14.0,
     "cost_per_lead": 53.86,
@@ -4011,8 +4011,8 @@
      },
      {
       "date": "2026-12-27",
-      "spend": 35.4,
-      "impressions": 864,
+      "spend": 35.41,
+      "impressions": 865,
       "link_clicks": 25,
       "leads": 2.0
      }
@@ -4168,12 +4168,12 @@
    },
    {
     "month": "2026-12",
-    "booked": 212,
+    "booked": 213,
     "canceled": 18,
     "kept": 115,
     "no_show": 1,
     "unconfirmed": 75,
-    "upcoming": 3,
+    "upcoming": 4,
     "paid": 5,
     "kept_and_paid": 5,
     "paid_90d": 5,
@@ -4195,21 +4195,21 @@
   ]
  },
  "smith_linkage": {
-  "calls": 379,
-  "booked": 152,
-  "message_only": 209,
+  "calls": 381,
+  "booked": 153,
+  "message_only": 210,
   "declined": 18,
   "unclassified": 0,
-  "linked": 165,
-  "screened": 165,
+  "linked": 166,
+  "screened": 166,
   "price_objection": 16,
   "free_service": 7,
-  "transcript_fetched": 365,
+  "transcript_fetched": 367,
   "recorded": 0,
   "calendar_matched": 98,
-  "intake_matched": 67,
+  "intake_matched": 68,
   "ambiguous": 0,
-  "unmatched": 214,
+  "unmatched": 215,
   "start_date": "2026-11-29",
   "end_date": "2026-12-28",
   "last_activity": "2026-12-28"
@@ -4219,10 +4219,10 @@
   "lead_to_client_source": "measured (Lawmatics hired/total)",
   "target_roas": 5.0,
   "ltv_per_matter": 2367.88,
-  "lead_to_paying_client_rate": 0.0348,
-  "lead_to_matter_rate": 0.0423,
+  "lead_to_paying_client_rate": 0.0347,
+  "lead_to_matter_rate": 0.0421,
   "paying_share_of_new_matters": 0.8235,
-  "conversion_window_note": "402 leads, 17 matters opened, 14 collected (30 days; recent matters may still convert)",
+  "conversion_window_note": "404 leads, 17 matters opened, 14 collected (30 days; recent matters may still convert)",
   "max_cac_for_target": 473.58,
   "breakeven_cost_per_conv": 19.42,
   "campaign_economics": [
@@ -4313,7 +4313,7 @@
   "monthly_revenue_forfeited": 8053.86
  },
  "_meta": {
-  "generated_at": "2026-12-28T22:57:32+00:00",
+  "generated_at": "2026-12-28T23:53:45+00:00",
   "generated_date": "2026-12-28",
   "review_windows": {
    "prior_week": [
@@ -4334,83 +4334,83 @@
    ]
   },
   "sources": {
-   "ga4": {
-    "status": "ok",
-    "at": "2026-12-28T22:56:04+00:00",
-    "secs": 2.3
-   },
    "gsc": {
     "status": "ok",
-    "at": "2026-12-28T22:56:04+00:00",
-    "secs": 2.4
+    "at": "2026-12-28T23:52:37+00:00",
+    "secs": 1.7
+   },
+   "ga4": {
+    "status": "ok",
+    "at": "2026-12-28T23:52:39+00:00",
+    "secs": 3.8
    },
    "ads": {
     "status": "ok",
-    "at": "2026-12-28T22:56:08+00:00",
-    "secs": 7.0
+    "at": "2026-12-28T23:52:45+00:00",
+    "secs": 9.1
    },
    "callrail": {
     "status": "ok",
-    "at": "2026-12-28T22:56:09+00:00",
-    "secs": 5.7
+    "at": "2026-12-28T23:52:46+00:00",
+    "secs": 6.9
    },
-   "clio": {
+   "lawmatics": {
     "status": "ok",
-    "at": "2026-12-28T22:56:12+00:00",
-    "secs": 10.2
+    "at": "2026-12-28T23:52:52+00:00",
+    "secs": 14.5
    },
    "qbo": {
     "status": "snapshot",
-    "at": "2026-12-28T22:56:12+00:00",
+    "at": "2026-12-28T23:52:52+00:00",
     "secs": 0.0,
     "captured_at": "2026-08-25",
     "period": "2026-01-01 to 2026-08-25"
    },
    "gsc_cil": {
     "status": "ok",
-    "at": "2026-12-28T22:56:13+00:00",
-    "secs": 1.1
+    "at": "2026-12-28T23:52:52+00:00",
+    "secs": 0.8
    },
    "gsc_ell": {
     "status": "ok",
-    "at": "2026-12-28T22:56:14+00:00",
-    "secs": 1.1
+    "at": "2026-12-28T23:52:53+00:00",
+    "secs": 0.8
    },
-   "lawmatics": {
+   "clio": {
     "status": "ok",
-    "at": "2026-12-28T22:56:25+00:00",
-    "secs": 21.7
+    "at": "2026-12-28T23:52:55+00:00",
+    "secs": 19.1
    },
    "meta_ads": {
     "status": "ok",
-    "at": "2026-12-28T22:56:29+00:00",
-    "secs": 3.4
+    "at": "2026-12-28T23:52:59+00:00",
+    "secs": 4.2
    },
    "consultations": {
     "status": "ok",
-    "at": "2026-12-28T22:56:46+00:00",
-    "secs": 32.7
+    "at": "2026-12-28T23:53:21+00:00",
+    "secs": 28.0
    },
    "intake": {
     "status": "ok",
-    "at": "2026-12-28T22:57:29+00:00",
-    "secs": 79.6
+    "at": "2026-12-28T23:53:38+00:00",
+    "secs": 51.5
    },
    "smith": {
     "status": "ok",
-    "at": "2026-12-28T22:57:29+00:00",
-    "secs": 80.6,
+    "at": "2026-12-28T23:53:38+00:00",
+    "secs": 53.1,
     "snapshot_captured_at": "2026-11-23T13:17:21-08:00"
    },
    "monthly_consultations": {
     "status": "ok",
-    "at": "2026-12-28T22:57:32+00:00",
-    "secs": 2.7
+    "at": "2026-12-28T23:53:44+00:00",
+    "secs": 6.1
    },
    "smith_linkage": {
     "status": "ok",
-    "at": "2026-12-28T22:57:32+00:00",
-    "secs": 0.5
+    "at": "2026-12-28T23:53:45+00:00",
+    "secs": 0.7
    }
   },
   "errors": {},
